@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 46,
-    "agent": 46,
-    "client": 46
+    "updater": 47,
+    "agent": 47,
+    "client": 47
   },
   "releases": [
+    {
+      "versionCode": 47,
+      "versionName": "0.15.7",
+      "source": "v0.14.3-23-gcabfcf3 (cabfcf3)",
+      "commit": "cabfcf3e4cd2da9a3ca6a15f2d37f31c9a91f8a7",
+      "updaterSource": "v0.14.3-23-gcabfcf3 (cabfcf3)",
+      "updaterCommit": "cabfcf3e4cd2da9a3ca6a15f2d37f31c9a91f8a7",
+      "date": "2026-12-21T10:13:19Z",
+      "notes": "S25'ten arama kontrolü (aç/reddet/kapat/ara/hoparlör) ve aramayı S25'te dinleme",
+      "apps": {
+        "agent": {
+          "path": "apks/47/a20remote-agent-0.15.7.apk",
+          "sha256": "cca493cae437d86fc54b2f4184d9f150ec3da34d3596efee9df5f40edce549f4",
+          "size": 213246,
+          "versionName": "0.15.7"
+        },
+        "client": {
+          "path": "apks/47/a20remote-client-0.15.7.apk",
+          "sha256": "4d000296b4f76803f89666f4ce08da14711147c6588b1446b04c9c3166d59ded",
+          "size": 151989,
+          "versionName": "0.15.7"
+        },
+        "updater": {
+          "path": "apks/47/a20remote-updater-0.15.7.apk",
+          "sha256": "dbea4c8887ecf6fd826cd6f1f08ee7323316a1f2b9c77e8a5734587d0aa2df69",
+          "size": 83884,
+          "versionName": "0.15.7"
+        }
+      }
+    },
     {
       "versionCode": 46,
       "versionName": "0.15.6",

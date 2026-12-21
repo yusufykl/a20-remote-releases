@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 51,
-    "agent": 51,
-    "client": 51
+    "updater": 52,
+    "agent": 52,
+    "client": 52
   },
   "releases": [
+    {
+      "versionCode": 52,
+      "versionName": "0.16.2",
+      "source": "v0.14.3-28-g17aa11f (17aa11f)",
+      "commit": "17aa11f9a650546abfbd11761d63ef651f37fb42",
+      "updaterSource": "v0.14.3-28-g17aa11f (17aa11f)",
+      "updaterCommit": "17aa11f9a650546abfbd11761d63ef651f37fb42",
+      "date": "2026-12-21T11:59:12Z",
+      "notes": "Konuşma anahtarı doğrudan ses sürücüsüne",
+      "apps": {
+        "agent": {
+          "path": "apks/52/a20remote-agent-0.16.2.apk",
+          "sha256": "02c034f0854398cd463e9d477d0ac41d03d9e4b5a5ae02e02f0c12ab30fdfbbc",
+          "size": 221990,
+          "versionName": "0.16.2"
+        },
+        "client": {
+          "path": "apks/52/a20remote-client-0.16.2.apk",
+          "sha256": "25f6611d130ea7d48618bbc85e19893a516b495825c845963bd4836ced71a529",
+          "size": 156197,
+          "versionName": "0.16.2"
+        },
+        "updater": {
+          "path": "apks/52/a20remote-updater-0.16.2.apk",
+          "sha256": "54abbabaf8a34fe30625c30585aeb718a72d4f355ca728ff7d581626f59fcaf7",
+          "size": 83884,
+          "versionName": "0.16.2"
+        }
+      }
+    },
     {
       "versionCode": 51,
       "versionName": "0.16.1",

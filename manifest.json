@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 77,
-    "agent": 77,
-    "client": 77
+    "updater": 78,
+    "agent": 78,
+    "client": 78
   },
   "releases": [
+    {
+      "versionCode": 78,
+      "versionName": "0.18.2",
+      "source": "a5e9ed0 (a5e9ed0)",
+      "commit": "a5e9ed0d22f7ed489e11017790c67bfed216ad3c",
+      "updaterSource": "a5e9ed0 (a5e9ed0)",
+      "updaterCommit": "a5e9ed0d22f7ed489e11017790c67bfed216ad3c",
+      "date": "2026-12-21T20:32:32Z",
+      "notes": "Pil: kullanılmıyorken A20 uyutuluyor",
+      "apps": {
+        "agent": {
+          "path": "apks/78/a20remote-agent-0.18.2.apk",
+          "sha256": "962f68d63d0d363be32a1aa02514c824d438ee1b8ebdb9e9a287aae39fda39a3",
+          "size": 2687754,
+          "versionName": "0.18.2"
+        },
+        "client": {
+          "path": "apks/78/a20remote-client-0.18.2.apk",
+          "sha256": "e41a719bdbd6ed88ea3b3640b92a6fe300c87d04c0e5b9b9e65ffc8ba414e9a5",
+          "size": 168569,
+          "versionName": "0.18.2"
+        },
+        "updater": {
+          "path": "apks/78/a20remote-updater-0.18.2.apk",
+          "sha256": "4e04d7a04830037c411780773bf1e58fe2f32f28c72cda6eb9ae7d3ded2c62ad",
+          "size": 83976,
+          "versionName": "0.18.2"
+        }
+      }
+    },
     {
       "versionCode": 77,
       "versionName": "0.18.1",

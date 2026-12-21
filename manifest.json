@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 81,
-    "agent": 81,
-    "client": 81
+    "updater": 82,
+    "agent": 82,
+    "client": 82
   },
   "releases": [
+    {
+      "versionCode": 82,
+      "versionName": "0.20.1",
+      "source": "127217c (127217c)",
+      "commit": "127217c2e147a10b3632bd34f6537efa0ce45a33",
+      "updaterSource": "127217c (127217c)",
+      "updaterCommit": "127217c2e147a10b3632bd34f6537efa0ce45a33",
+      "date": "2026-12-21T21:31:53Z",
+      "notes": "Yeni SMS'te isim ya da numara yazdıkça kişiler çıkar; konuşmada kime yazdığın görünür.",
+      "apps": {
+        "agent": {
+          "path": "apks/82/a20remote-agent-0.20.1.apk",
+          "sha256": "024061a4da1a51fecad32579133680df3031774d90631434d61e8119448061b2",
+          "size": 2763958,
+          "versionName": "0.20.1"
+        },
+        "client": {
+          "path": "apks/82/a20remote-client-0.20.1.apk",
+          "sha256": "50b29139d4c1b0efc288f5096e07bd86425470e95941508116d15f3678a66637",
+          "size": 216633,
+          "versionName": "0.20.1"
+        },
+        "updater": {
+          "path": "apks/82/a20remote-updater-0.20.1.apk",
+          "sha256": "66b138b170b962204d1b736d70f9cb6cfffe68471c5dd3d0e38d1f6ab29b2303",
+          "size": 85664,
+          "versionName": "0.20.1"
+        }
+      }
+    },
     {
       "versionCode": 81,
       "versionName": "0.20.0",

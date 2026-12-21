@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 40,
-    "agent": 40,
-    "client": 40
+    "updater": 42,
+    "agent": 42,
+    "client": 42
   },
   "releases": [
+    {
+      "versionCode": 42,
+      "versionName": "0.15.2",
+      "source": "v0.14.3-16-ged3644b (ed3644b)",
+      "commit": "ed3644b934b4c56c31fdd955fbaa452ef7e368da",
+      "updaterSource": "v0.14.3-16-ged3644b (ed3644b)",
+      "updaterCommit": "ed3644b934b4c56c31fdd955fbaa452ef7e368da",
+      "date": "2026-12-21T07:24:30Z",
+      "notes": "S25 açılış çökmesi düzeltmesi (arka plan hizmeti), çökme raporu",
+      "apps": {
+        "agent": {
+          "path": "apks/42/a20remote-agent-0.15.2.apk",
+          "sha256": "09693bf49d4fef38a75ced93c941bf53c302ac2fd7b8890d4fde722d008593a6",
+          "size": 187178,
+          "versionName": "0.15.2"
+        },
+        "client": {
+          "path": "apks/42/a20remote-client-0.15.2.apk",
+          "sha256": "9e83c78bf6639a6f0bc8e1aafc3ec8997feca6a0eb7fe2e72884b68f899d883d",
+          "size": 142893,
+          "versionName": "0.15.2"
+        },
+        "updater": {
+          "path": "apks/42/a20remote-updater-0.15.2.apk",
+          "sha256": "389283b5340bb78e564d6032c84368ec36423ff30b5d46864c575138495465e0",
+          "size": 83884,
+          "versionName": "0.15.2"
+        }
+      }
+    },
     {
       "versionCode": 41,
       "versionName": "0.13.5.r41",

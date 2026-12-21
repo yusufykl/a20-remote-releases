@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 43,
-    "agent": 43,
-    "client": 43
+    "updater": 44,
+    "agent": 44,
+    "client": 44
   },
   "releases": [
+    {
+      "versionCode": 44,
+      "versionName": "0.15.4",
+      "source": "v0.14.3-20-gf4faaaa (f4faaaa)",
+      "commit": "f4faaaa66fd703312592d88a5ee351eb6de22067",
+      "updaterSource": "v0.14.3-20-gf4faaaa (f4faaaa)",
+      "updaterCommit": "f4faaaa66fd703312592d88a5ee351eb6de22067",
+      "date": "2026-12-21T08:06:16Z",
+      "notes": "Cep kilidi: Kilitle ile A20 dokunmatiği yok sayılır",
+      "apps": {
+        "agent": {
+          "path": "apks/44/a20remote-agent-0.15.4.apk",
+          "sha256": "821a8c05e0673c538f8512b935a3d94052127cf1ef9b151c136bc8c2f51e329c",
+          "size": 192222,
+          "versionName": "0.15.4"
+        },
+        "client": {
+          "path": "apks/44/a20remote-client-0.15.4.apk",
+          "sha256": "2f32077ecc23daaf097a32e35c2899daa929d5c847629642db1f3b51adc5824e",
+          "size": 143345,
+          "versionName": "0.15.4"
+        },
+        "updater": {
+          "path": "apks/44/a20remote-updater-0.15.4.apk",
+          "sha256": "7a07bdb3a761911e4b239c79d28bde512db1b9185caa2866702f6bd4c9527d2e",
+          "size": 83880,
+          "versionName": "0.15.4"
+        }
+      }
+    },
     {
       "versionCode": 43,
       "versionName": "0.15.3",

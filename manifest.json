@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 49,
-    "agent": 49,
-    "client": 49
+    "updater": 50,
+    "agent": 50,
+    "client": 50
   },
   "releases": [
+    {
+      "versionCode": 50,
+      "versionName": "0.16.0",
+      "source": "v0.14.3-26-g248be9e (248be9e)",
+      "commit": "248be9eee1fd776e344afdfc6d38b7b7f8677d58",
+      "updaterSource": "v0.14.3-26-g248be9e (248be9e)",
+      "updaterCommit": "248be9eee1fd776e344afdfc6d38b7b7f8677d58",
+      "date": "2026-12-21T11:40:29Z",
+      "notes": "Konuşma: Samsung g_call_forwarding_enable",
+      "apps": {
+        "agent": {
+          "path": "apks/50/a20remote-agent-0.16.0.apk",
+          "sha256": "1c9987ce6818ed6ba086307cc68f8d879678bb211008c7452393171742501e25",
+          "size": 219290,
+          "versionName": "0.16.0"
+        },
+        "client": {
+          "path": "apks/50/a20remote-client-0.16.0.apk",
+          "sha256": "453ad65f011c2f560e12900583d692fa686ad47ad53d42cbcf86dbd46ebec383",
+          "size": 155949,
+          "versionName": "0.16.0"
+        },
+        "updater": {
+          "path": "apks/50/a20remote-updater-0.16.0.apk",
+          "sha256": "3c92e3390a1965b7a3c16bf12c8dbc5dc85de4cdd4b20fe0dea31dc17e318c23",
+          "size": 83884,
+          "versionName": "0.16.0"
+        }
+      }
+    },
     {
       "versionCode": 49,
       "versionName": "0.15.9",

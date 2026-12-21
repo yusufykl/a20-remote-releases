@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 66,
-    "agent": 66,
-    "client": 66
+    "updater": 67,
+    "agent": 67,
+    "client": 67
   },
   "releases": [
+    {
+      "versionCode": 67,
+      "versionName": "0.17.4",
+      "source": "v0.14.3-45-gd465930 (d465930)",
+      "commit": "d46593088c0c2eb5a1bafd1592a8f4db075b4beb",
+      "updaterSource": "v0.14.3-45-gd465930 (d465930)",
+      "updaterCommit": "d46593088c0c2eb5a1bafd1592a8f4db075b4beb",
+      "date": "2026-12-21T14:40:21Z",
+      "notes": "Bilgisayarsız başlatma: hotspot/Wi-Fi geçişi",
+      "apps": {
+        "agent": {
+          "path": "apks/67/a20remote-agent-0.17.4.apk",
+          "sha256": "ca21829af8810e335628fc4e44d8b9205a76119826b507dd8a3f850d83fdb735",
+          "size": 2651942,
+          "versionName": "0.17.4"
+        },
+        "client": {
+          "path": "apks/67/a20remote-client-0.17.4.apk",
+          "sha256": "f8dc3237942a898a393c4c18950f4cdf7404e2f0e8c5d561643eced8ebf1edd9",
+          "size": 163493,
+          "versionName": "0.17.4"
+        },
+        "updater": {
+          "path": "apks/67/a20remote-updater-0.17.4.apk",
+          "sha256": "ebd7bd9f2e3c5ed97d79ea98d5899d11151d4e91acec650d6785827db7026ea5",
+          "size": 83976,
+          "versionName": "0.17.4"
+        }
+      }
+    },
     {
       "versionCode": 66,
       "versionName": "0.17.3",

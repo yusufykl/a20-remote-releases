@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 83,
-    "agent": 83,
-    "client": 83
+    "updater": 84,
+    "agent": 84,
+    "client": 84
   },
   "releases": [
+    {
+      "versionCode": 84,
+      "versionName": "0.21.1",
+      "source": "2df90cc (2df90cc)",
+      "commit": "2df90ccf11cdb1df80b33b1a4e7ae658747c63ed",
+      "updaterSource": "2df90cc (2df90cc)",
+      "updaterCommit": "2df90ccf11cdb1df80b33b1a4e7ae658747c63ed",
+      "date": "2026-12-21T23:25:30Z",
+      "notes": "A20 hattıyla görüşmede S25 mikrofonunun susturulması düzeltildi.",
+      "apps": {
+        "agent": {
+          "path": "apks/84/a20remote-agent-0.21.1.apk",
+          "sha256": "37ed0e1632a62fb1158748af328952a71c6dfc4d93a40e2941b24f461701efca",
+          "size": 2778598,
+          "versionName": "0.21.1"
+        },
+        "client": {
+          "path": "apks/84/a20remote-client-0.21.1.apk",
+          "sha256": "3ff1ad16526208ef9efc4c935ff054c9d524475b6305842ecbd7028deb6bef03",
+          "size": 234797,
+          "versionName": "0.21.1"
+        },
+        "updater": {
+          "path": "apks/84/a20remote-updater-0.21.1.apk",
+          "sha256": "558f4a1db5301b039490804033aa868400c0c77b4e3d63b457b0035a49d3e168",
+          "size": 85668,
+          "versionName": "0.21.1"
+        }
+      }
+    },
     {
       "versionCode": 83,
       "versionName": "0.21.0",

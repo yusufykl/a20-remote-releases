@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 75,
-    "agent": 75,
-    "client": 75
+    "updater": 76,
+    "agent": 76,
+    "client": 76
   },
   "releases": [
+    {
+      "versionCode": 76,
+      "versionName": "0.18.0",
+      "source": "e34676a (e34676a)",
+      "commit": "e34676ad6bdc0444499c6f449f3f4bc1643c7a83",
+      "updaterSource": "e34676a (e34676a)",
+      "updaterCommit": "e34676ad6bdc0444499c6f449f3f4bc1643c7a83",
+      "date": "2026-12-21T19:54:16Z",
+      "notes": "A20 ekranı S25 bağlıyken fiziksel kapalı",
+      "apps": {
+        "agent": {
+          "path": "apks/76/a20remote-agent-0.18.0.apk",
+          "sha256": "6c1159604bb19f41823cfa996556747791e8b1c8763b7d06d67f32dc27077c52",
+          "size": 2680218,
+          "versionName": "0.18.0"
+        },
+        "client": {
+          "path": "apks/76/a20remote-client-0.18.0.apk",
+          "sha256": "71d947b6ef0db58ce868c569f2bb3703c01e0bd3825a7c069b0ef44020310f73",
+          "size": 167513,
+          "versionName": "0.18.0"
+        },
+        "updater": {
+          "path": "apks/76/a20remote-updater-0.18.0.apk",
+          "sha256": "7276c485d50c60fe0458460df88d01ed4bc6357ff2caabde98ff65f3dee781a0",
+          "size": 83972,
+          "versionName": "0.18.0"
+        }
+      }
+    },
     {
       "versionCode": 75,
       "versionName": "0.17.12",

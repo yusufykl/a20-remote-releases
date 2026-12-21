@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 52,
-    "agent": 52,
-    "client": 52
+    "updater": 53,
+    "agent": 53,
+    "client": 53
   },
   "releases": [
+    {
+      "versionCode": 53,
+      "versionName": "0.16.3",
+      "source": "v0.14.3-29-g55c0b46 (55c0b46)",
+      "commit": "55c0b464c8addfa00685003b3d051f8e7288ad6c",
+      "updaterSource": "v0.14.3-29-g55c0b46 (55c0b46)",
+      "updaterCommit": "55c0b464c8addfa00685003b3d051f8e7288ad6c",
+      "date": "2026-12-21T12:24:41Z",
+      "notes": "Dinlemede yalnız karşı taraf",
+      "apps": {
+        "agent": {
+          "path": "apks/53/a20remote-agent-0.16.3.apk",
+          "sha256": "4858826d2fc321458776ecdd21f91a3bbaa44bfaf11b480009c23bff0f3cc729",
+          "size": 221990,
+          "versionName": "0.16.3"
+        },
+        "client": {
+          "path": "apks/53/a20remote-client-0.16.3.apk",
+          "sha256": "caca64cfea44d94f29e7d6538e406485b235f830db82c55cd654b7be82abadbd",
+          "size": 156161,
+          "versionName": "0.16.3"
+        },
+        "updater": {
+          "path": "apks/53/a20remote-updater-0.16.3.apk",
+          "sha256": "236fd897ca9f5ba79b90988fccf17ca6eb2983f9f823ee333fe4a5e44dafdebd",
+          "size": 83884,
+          "versionName": "0.16.3"
+        }
+      }
+    },
     {
       "versionCode": 52,
       "versionName": "0.16.2",

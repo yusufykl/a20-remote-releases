@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 67,
-    "agent": 67,
-    "client": 67
+    "updater": 68,
+    "agent": 68,
+    "client": 68
   },
   "releases": [
+    {
+      "versionCode": 68,
+      "versionName": "0.17.5",
+      "source": "v0.14.3-46-g51a3cef (51a3cef)",
+      "commit": "51a3cefc59919134e7a0d7fae23e458c1baa8341",
+      "updaterSource": "v0.14.3-46-g51a3cef (51a3cef)",
+      "updaterCommit": "51a3cefc59919134e7a0d7fae23e458c1baa8341",
+      "date": "2026-12-21T14:48:58Z",
+      "notes": "Bilgisayarsız başlatma: Wi-Fi paneli",
+      "apps": {
+        "agent": {
+          "path": "apks/68/a20remote-agent-0.17.5.apk",
+          "sha256": "2738822c68e3896e466fb04027c7cb39a5d10d37de60f93260b92ff476c5c7e6",
+          "size": 2655626,
+          "versionName": "0.17.5"
+        },
+        "client": {
+          "path": "apks/68/a20remote-client-0.17.5.apk",
+          "sha256": "fc370a0f6cbfd9c5fc51675e155f126591e533251c480de6bafec3444708040b",
+          "size": 163593,
+          "versionName": "0.17.5"
+        },
+        "updater": {
+          "path": "apks/68/a20remote-updater-0.17.5.apk",
+          "sha256": "91f5817758bd4a5b912fb103251b070f552475abd22b54ef5ceb6d05238aa04f",
+          "size": 83976,
+          "versionName": "0.17.5"
+        }
+      }
+    },
     {
       "versionCode": 67,
       "versionName": "0.17.4",

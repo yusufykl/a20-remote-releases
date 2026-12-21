@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 86,
-    "agent": 86,
-    "client": 86
+    "updater": 87,
+    "agent": 87,
+    "client": 87
   },
   "releases": [
+    {
+      "versionCode": 87,
+      "versionName": "0.21.4",
+      "source": "63de42f (63de42f)",
+      "commit": "63de42fabb04552448dffb1e3226bbbaf54a0b81",
+      "updaterSource": "63de42f (63de42f)",
+      "updaterCommit": "63de42fabb04552448dffb1e3226bbbaf54a0b81",
+      "date": "2026-12-21T23:55:08Z",
+      "notes": "A20 hattında tuş takımı çalışır; çalarken çıkan yanlış mikrofon uyarısı düzeltildi.",
+      "apps": {
+        "agent": {
+          "path": "apks/87/a20remote-agent-0.21.4.apk",
+          "sha256": "175946ee0c3148a69aef037c8a72d5287b6da04df9b272948c5ffb63e8a6e638",
+          "size": 2782858,
+          "versionName": "0.21.4"
+        },
+        "client": {
+          "path": "apks/87/a20remote-client-0.21.4.apk",
+          "sha256": "39a9a24acfae22a5ab38da4417dd2209c4d3b4c19619aa83875a186bb9f8a008",
+          "size": 236325,
+          "versionName": "0.21.4"
+        },
+        "updater": {
+          "path": "apks/87/a20remote-updater-0.21.4.apk",
+          "sha256": "5bb3cc6a392727cce7ad25553fb95e6f573287857c4dcd57ea153bd403a35fda",
+          "size": 85668,
+          "versionName": "0.21.4"
+        }
+      }
+    },
     {
       "versionCode": 86,
       "versionName": "0.21.3",

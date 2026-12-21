@@ -8,6 +8,36 @@
   },
   "releases": [
     {
+      "versionCode": 41,
+      "versionName": "0.13.5.r41",
+      "source": "v0.13.5 (49acca3)",
+      "commit": "49acca3640da5f2295f2d6850f62a5b2d5d99599",
+      "updaterSource": "v0.14.3-14-g12419a7 (12419a7)",
+      "updaterCommit": "12419a708055b4eacf2dc6fb50d35b95ded985c2",
+      "date": "2026-12-21T07:19:37Z",
+      "notes": "Acil geri dönüş: 0.13.5 istemcisi (0.15.1 istemcisi S25'te açılışta çöküyor). Yalnızca S25'e tarayıcıdan kurulacak.",
+      "apps": {
+        "agent": {
+          "path": "apks/41/a20remote-agent-0.13.5.r41.apk",
+          "sha256": "95abb5b7b47c0cea9b99c121f82c211ab9b9ac0d3f5f9a440be5b70763d5087b",
+          "size": 158634,
+          "versionName": "0.13.5.r41"
+        },
+        "client": {
+          "path": "apks/41/a20remote-client-0.13.5.r41.apk",
+          "sha256": "d0032be766b88efc9ec61b6461164b73b614f0bec77141849f697f82b181f6c6",
+          "size": 117441,
+          "versionName": "0.13.5.r41"
+        },
+        "updater": {
+          "path": "apks/41/a20remote-updater-0.15.1.r41.apk",
+          "sha256": "58a85c9cb942cd3dd6b9c29974e0bd73310ceb86e4cfb80fe9b509440ca7f9b0",
+          "size": 80736,
+          "versionName": "0.15.1.r41"
+        }
+      }
+    },
+    {
       "versionCode": 40,
       "versionName": "0.15.1.r40",
       "source": "v0.14.3-14-g12419a7 (12419a7)",

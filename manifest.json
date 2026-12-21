@@ -1,8 +1,40 @@
 {
   "schema": 1,
   "pollSeconds": 120,
-  "target": {},
+  "target": {
+    "updater": 40
+  },
   "releases": [
+    {
+      "versionCode": 40,
+      "versionName": "0.15.1.r40",
+      "source": "v0.14.3-14-g12419a7 (12419a7)",
+      "commit": "12419a708055b4eacf2dc6fb50d35b95ded985c2",
+      "updaterSource": "v0.14.3-14-g12419a7 (12419a7)",
+      "updaterCommit": "12419a708055b4eacf2dc6fb50d35b95ded985c2",
+      "date": "2026-12-21T07:06:06Z",
+      "notes": "Deneme: yalnızca güncelleyicinin kendini güncellemesi",
+      "apps": {
+        "agent": {
+          "path": "apks/40/a20remote-agent-0.15.1.r40.apk",
+          "sha256": "d16374bd5d82ae22e74c77ba16205df1a41dc72a0d50e5923e8f3e3ee3e841c0",
+          "size": 183950,
+          "versionName": "0.15.1.r40"
+        },
+        "client": {
+          "path": "apks/40/a20remote-client-0.15.1.r40.apk",
+          "sha256": "11c55d6c4ec2667b86658765b6fd928d47bda140946fb18d80e9dbeb372391d4",
+          "size": 136337,
+          "versionName": "0.15.1.r40"
+        },
+        "updater": {
+          "path": "apks/40/a20remote-updater-0.15.1.r40.apk",
+          "sha256": "baf94542ff22b496860685f3f65a56eeb6f926ad44ad654910f312fccee5920a",
+          "size": 80808,
+          "versionName": "0.15.1.r40"
+        }
+      }
+    },
     {
       "versionCode": 39,
       "versionName": "0.15.1",

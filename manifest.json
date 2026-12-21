@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 61,
-    "agent": 61,
-    "client": 61
+    "updater": 62,
+    "agent": 62,
+    "client": 62
   },
   "releases": [
+    {
+      "versionCode": 62,
+      "versionName": "0.16.12",
+      "source": "v0.14.3-38-gf462272 (f462272)",
+      "commit": "f4622723290085855bc33a2c0bf5c3d91cd4ad1d",
+      "updaterSource": "v0.14.3-38-gf462272 (f462272)",
+      "updaterCommit": "f4622723290085855bc33a2c0bf5c3d91cd4ad1d",
+      "date": "2026-12-21T13:20:53Z",
+      "notes": "S25 ekranı A20 yönünü izler",
+      "apps": {
+        "agent": {
+          "path": "apks/62/a20remote-agent-0.16.12.apk",
+          "sha256": "2ff427a7dd129f2f009c93d346ac2d097254b262199473fbbb73f4f1cfbcc1d0",
+          "size": 229150,
+          "versionName": "0.16.12"
+        },
+        "client": {
+          "path": "apks/62/a20remote-client-0.16.12.apk",
+          "sha256": "6a392e2828f43add413f9517005e57960b11da3ee16798899eb3466868df8e75",
+          "size": 162321,
+          "versionName": "0.16.12"
+        },
+        "updater": {
+          "path": "apks/62/a20remote-updater-0.16.12.apk",
+          "sha256": "65eb4f35d95fb564ee1afc0ec00de9259623851d498838232e7acd386915b52d",
+          "size": 83980,
+          "versionName": "0.16.12"
+        }
+      }
+    },
     {
       "versionCode": 61,
       "versionName": "0.16.11",

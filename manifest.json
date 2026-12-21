@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 64,
-    "agent": 64,
-    "client": 64
+    "updater": 65,
+    "agent": 65,
+    "client": 65
   },
   "releases": [
+    {
+      "versionCode": 65,
+      "versionName": "0.17.2",
+      "source": "v0.14.3-43-g0f34df9 (0f34df9)",
+      "commit": "0f34df996297ad9c1bbb7e6cd010c57857afd862",
+      "updaterSource": "v0.14.3-43-g0f34df9 (0f34df9)",
+      "updaterCommit": "0f34df996297ad9c1bbb7e6cd010c57857afd862",
+      "date": "2026-12-21T14:16:35Z",
+      "notes": "Bilgisayarsız başlatma düzeltmesi",
+      "apps": {
+        "agent": {
+          "path": "apks/65/a20remote-agent-0.17.2.apk",
+          "sha256": "ac12c1c60f46586353855d6ba6fbd103ccecffb2ebe1dc15cb8247bc90ef37d3",
+          "size": 2651262,
+          "versionName": "0.17.2"
+        },
+        "client": {
+          "path": "apks/65/a20remote-client-0.17.2.apk",
+          "sha256": "c251a0b6f2b81971fbab1ffc3f627974e4e962d60d8d897ec3335ea2acb5feef",
+          "size": 163365,
+          "versionName": "0.17.2"
+        },
+        "updater": {
+          "path": "apks/65/a20remote-updater-0.17.2.apk",
+          "sha256": "06c96ffe47adcbbd2b972ae5ab938e90a3b4845dd910a2ba901fa9c63c983070",
+          "size": 83976,
+          "versionName": "0.17.2"
+        }
+      }
+    },
     {
       "versionCode": 64,
       "versionName": "0.17.1",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 85,
-    "agent": 85,
-    "client": 85
+    "updater": 86,
+    "agent": 86,
+    "client": 86
   },
   "releases": [
+    {
+      "versionCode": 86,
+      "versionName": "0.21.3",
+      "source": "7633404 (7633404)",
+      "commit": "763340485f1b02f39856c01020b33c14241a89e0",
+      "updaterSource": "7633404 (7633404)",
+      "updaterCommit": "763340485f1b02f39856c01020b33c14241a89e0",
+      "date": "2026-12-21T23:49:29Z",
+      "notes": "A20 hattıyla ararken süre sayacı karşı taraf açınca başlar.",
+      "apps": {
+        "agent": {
+          "path": "apks/86/a20remote-agent-0.21.3.apk",
+          "sha256": "403f9266a5c50d359b9c6ddca8a54d3862d4add5c02ca67b08355fe201b4eefa",
+          "size": 2780626,
+          "versionName": "0.21.3"
+        },
+        "client": {
+          "path": "apks/86/a20remote-client-0.21.3.apk",
+          "sha256": "9001fa0255c56c00893a508cf4e779fcc4640486dea9cfed65348f8ae5eed78c",
+          "size": 235429,
+          "versionName": "0.21.3"
+        },
+        "updater": {
+          "path": "apks/86/a20remote-updater-0.21.3.apk",
+          "sha256": "e93de9b92632784b99d8fe02a0481a83581154565b87fc5b882887fab4e1196a",
+          "size": 85668,
+          "versionName": "0.21.3"
+        }
+      }
+    },
     {
       "versionCode": 85,
       "versionName": "0.21.2",

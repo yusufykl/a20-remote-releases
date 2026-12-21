@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 58,
-    "agent": 58,
-    "client": 58
+    "updater": 59,
+    "agent": 59,
+    "client": 59
   },
   "releases": [
+    {
+      "versionCode": 59,
+      "versionName": "0.16.9",
+      "source": "v0.14.3-35-g54b0ea9 (54b0ea9)",
+      "commit": "54b0ea92588bc48b496e064452d5ad0d28bd2a06",
+      "updaterSource": "v0.14.3-35-g54b0ea9 (54b0ea9)",
+      "updaterCommit": "54b0ea92588bc48b496e064452d5ad0d28bd2a06",
+      "date": "2026-12-21T13:01:34Z",
+      "notes": "Ses titreşim tamponu",
+      "apps": {
+        "agent": {
+          "path": "apks/59/a20remote-agent-0.16.9.apk",
+          "sha256": "3686228813427c8d8b87f95a2439acae7c6b17c00611f13301247b8b4483a4f9",
+          "size": 227066,
+          "versionName": "0.16.9"
+        },
+        "client": {
+          "path": "apks/59/a20remote-client-0.16.9.apk",
+          "sha256": "823f6c0f3f1f6d55af70e16c5578bec03f6d462cf60b9480090da22dedec8504",
+          "size": 159285,
+          "versionName": "0.16.9"
+        },
+        "updater": {
+          "path": "apks/59/a20remote-updater-0.16.9.apk",
+          "sha256": "b84c69f23392caed3dadceb7956f807b8eee9bc83ca3484760e06697f89add31",
+          "size": 83976,
+          "versionName": "0.16.9"
+        }
+      }
+    },
     {
       "versionCode": 58,
       "versionName": "0.16.8",

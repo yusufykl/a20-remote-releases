@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 50,
-    "agent": 50,
-    "client": 50
+    "updater": 51,
+    "agent": 51,
+    "client": 51
   },
   "releases": [
+    {
+      "versionCode": 51,
+      "versionName": "0.16.1",
+      "source": "v0.14.3-27-ga544cf2 (a544cf2)",
+      "commit": "a544cf22bb8a00aab884f8376f2a46749db48ee0",
+      "updaterSource": "v0.14.3-27-ga544cf2 (a544cf2)",
+      "updaterCommit": "a544cf22bb8a00aab884f8376f2a46749db48ee0",
+      "date": "2026-12-21T11:42:44Z",
+      "notes": "S25'te dinle düzeltmesi",
+      "apps": {
+        "agent": {
+          "path": "apks/51/a20remote-agent-0.16.1.apk",
+          "sha256": "703f169edd8212910a6f98bff1f3a93bc547e65e3b4c3a93faad9c1b93d817fd",
+          "size": 220018,
+          "versionName": "0.16.1"
+        },
+        "client": {
+          "path": "apks/51/a20remote-client-0.16.1.apk",
+          "sha256": "9716dda805dc993ef7d863224a682e9f42c649e1afa562581943dbde909b977f",
+          "size": 156077,
+          "versionName": "0.16.1"
+        },
+        "updater": {
+          "path": "apks/51/a20remote-updater-0.16.1.apk",
+          "sha256": "9bb7364fa6d7bf75f9a36deb7162d7aa023eea287d5bd8acad4a0b0edc6fb05e",
+          "size": 83884,
+          "versionName": "0.16.1"
+        }
+      }
+    },
     {
       "versionCode": 50,
       "versionName": "0.16.0",

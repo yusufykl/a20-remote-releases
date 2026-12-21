@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 47,
-    "agent": 47,
-    "client": 47
+    "updater": 48,
+    "agent": 48,
+    "client": 48
   },
   "releases": [
+    {
+      "versionCode": 48,
+      "versionName": "0.15.8",
+      "source": "v0.14.3-24-g2cc6adb (2cc6adb)",
+      "commit": "2cc6adbf7e07c31b97a9a018bab39ec2a83bfc6f",
+      "updaterSource": "v0.14.3-24-g2cc6adb (2cc6adb)",
+      "updaterCommit": "2cc6adbf7e07c31b97a9a018bab39ec2a83bfc6f",
+      "date": "2026-12-21T10:17:45Z",
+      "notes": "Arama sesi teşhisi",
+      "apps": {
+        "agent": {
+          "path": "apks/48/a20remote-agent-0.15.8.apk",
+          "sha256": "cbc6c2153392007aabeeb1fa2a148770771422875cf3d2928684dae9f06afb51",
+          "size": 214806,
+          "versionName": "0.15.8"
+        },
+        "client": {
+          "path": "apks/48/a20remote-client-0.15.8.apk",
+          "sha256": "299868adb47df9a053dcf787de0cdcacbb38a121d4923fcd0071fef8895d5a8c",
+          "size": 153169,
+          "versionName": "0.15.8"
+        },
+        "updater": {
+          "path": "apks/48/a20remote-updater-0.15.8.apk",
+          "sha256": "c386f29c3f066c2159181518c00bc6fada43dfb16dc9025ce4b667c6b122a095",
+          "size": 83884,
+          "versionName": "0.15.8"
+        }
+      }
+    },
     {
       "versionCode": 47,
       "versionName": "0.15.7",

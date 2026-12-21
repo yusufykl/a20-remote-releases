@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "pollSeconds": 120,
+  "target": {},
+  "releases": [
+    {
+      "versionCode": 38,
+      "versionName": "0.15.0",
+      "source": "v0.14.3-9-gb20bec1 (b20bec1)",
+      "commit": "b20bec1532ae0bc136fd049d2bc3c02d293cec55",
+      "updaterSource": "v0.14.3-9-gb20bec1 (b20bec1)",
+      "updaterCommit": "b20bec1532ae0bc136fd049d2bc3c02d293cec55",
+      "date": "2026-12-21T00:54:35Z",
+      "notes": "Bulut güncelleyici (A20 Güncelleyici), S25'ten 'A20'yi buluttan güncelle'",
+      "apps": {
+        "agent": {
+          "path": "apks/38/a20remote-agent-0.15.0.apk",
+          "sha256": "dbd9fc5a13e056f0c2b45cba0597ab6868f566e01cfaa6415117c64d8eaf7e01",
+          "size": 170226,
+          "versionName": "0.15.0"
+        },
+        "client": {
+          "path": "apks/38/a20remote-client-0.15.0.apk",
+          "sha256": "5bcd8125d79252895ef06e113409a41819e038d2a818a2833fc96f4f373e4c3c",
+          "size": 134685,
+          "versionName": "0.15.0"
+        },
+        "updater": {
+          "path": "apks/38/a20remote-updater-0.15.0.apk",
+          "sha256": "f92ea94442aef06e203e9ca0b663f6c4276856913d407d3419ee60432ff853e6",
+          "size": 65660,
+          "versionName": "0.15.0"
+        }
+      }
+    }
+  ]
+}

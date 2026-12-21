@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 56,
-    "agent": 56,
-    "client": 56
+    "updater": 57,
+    "agent": 57,
+    "client": 57
   },
   "releases": [
+    {
+      "versionCode": 57,
+      "versionName": "0.16.7",
+      "source": "v0.14.3-33-g47788b6 (47788b6)",
+      "commit": "47788b63de12fe812d38fa8fc72307324a026a0f",
+      "updaterSource": "v0.14.3-33-g47788b6 (47788b6)",
+      "updaterCommit": "47788b63de12fe812d38fa8fc72307324a026a0f",
+      "date": "2026-12-21T12:54:15Z",
+      "notes": "Yönlendirme modu kapatma düzeltmesi (önemli)",
+      "apps": {
+        "agent": {
+          "path": "apks/57/a20remote-agent-0.16.7.apk",
+          "sha256": "de6766b63f95a313dc684f7e8c1c9b2aa566126f84b2c9b135151de8f07d1871",
+          "size": 224394,
+          "versionName": "0.16.7"
+        },
+        "client": {
+          "path": "apks/57/a20remote-client-0.16.7.apk",
+          "sha256": "7f6430453790e00ecde25e593eeecbb07fc094b8138291ac0413de6571695e03",
+          "size": 157429,
+          "versionName": "0.16.7"
+        },
+        "updater": {
+          "path": "apks/57/a20remote-updater-0.16.7.apk",
+          "sha256": "b103080834fddb7f2b6801f66e2088d69bb235362960921727bcf44bdfda1d43",
+          "size": 83976,
+          "versionName": "0.16.7"
+        }
+      }
+    },
     {
       "versionCode": 56,
       "versionName": "0.16.6",

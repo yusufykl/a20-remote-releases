@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 57,
-    "agent": 57,
-    "client": 57
+    "updater": 58,
+    "agent": 58,
+    "client": 58
   },
   "releases": [
+    {
+      "versionCode": 58,
+      "versionName": "0.16.8",
+      "source": "v0.14.3-34-g42c5710 (42c5710)",
+      "commit": "42c5710ca40782be9a31fbcbd9ba1f28bfe3dbce",
+      "updaterSource": "v0.14.3-34-g42c5710 (42c5710)",
+      "updaterCommit": "42c5710ca40782be9a31fbcbd9ba1f28bfe3dbce",
+      "date": "2026-12-21T12:55:24Z",
+      "notes": "Çalarken dinleme düzeltmesi",
+      "apps": {
+        "agent": {
+          "path": "apks/58/a20remote-agent-0.16.8.apk",
+          "sha256": "286fa27c372397287360e4ae6ed00263f471675d40f3e97d48cf082cb2117ab8",
+          "size": 224166,
+          "versionName": "0.16.8"
+        },
+        "client": {
+          "path": "apks/58/a20remote-client-0.16.8.apk",
+          "sha256": "6e76b7c7c902c4370c5a5153179eb7cf8fc5f4ec118a599e6874fd453ac99582",
+          "size": 157529,
+          "versionName": "0.16.8"
+        },
+        "updater": {
+          "path": "apks/58/a20remote-updater-0.16.8.apk",
+          "sha256": "2ce52c2f2701a6470a2453418647b691490c7c17dc8749e2875ca2cdc97155fd",
+          "size": 83976,
+          "versionName": "0.16.8"
+        }
+      }
+    },
     {
       "versionCode": 57,
       "versionName": "0.16.7",

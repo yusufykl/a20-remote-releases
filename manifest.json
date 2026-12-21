@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 73,
-    "agent": 73,
-    "client": 73
+    "updater": 74,
+    "agent": 74,
+    "client": 74
   },
   "releases": [
+    {
+      "versionCode": 74,
+      "versionName": "0.17.11",
+      "source": "v0.14.3-52-g93db8be (93db8be)",
+      "commit": "93db8befeba0d862edf45a937d2f005d94bbf34e",
+      "updaterSource": "v0.14.3-52-g93db8be (93db8be)",
+      "updaterCommit": "93db8befeba0d862edf45a937d2f005d94bbf34e",
+      "date": "2026-12-21T15:28:59Z",
+      "notes": "Bilgisayarsız başlatma: TCP 5555 yolu",
+      "apps": {
+        "agent": {
+          "path": "apks/74/a20remote-agent-0.17.11.apk",
+          "sha256": "dc66399b958642677ae9a169bbc5187d8fcbd92cc6edc0b3fe15b19327c796f5",
+          "size": 2667230,
+          "versionName": "0.17.11"
+        },
+        "client": {
+          "path": "apks/74/a20remote-client-0.17.11.apk",
+          "sha256": "24bc81c9c3daa90ba369955c7b97200f7f00cfeba1b21a348426b650a6d3d583",
+          "size": 166185,
+          "versionName": "0.17.11"
+        },
+        "updater": {
+          "path": "apks/74/a20remote-updater-0.17.11.apk",
+          "sha256": "7feb7a08739c0edc9518c04e39020d139066bd2c6c90963017b801c72c050bec",
+          "size": 83980,
+          "versionName": "0.17.11"
+        }
+      }
+    },
     {
       "versionCode": 73,
       "versionName": "0.17.10",

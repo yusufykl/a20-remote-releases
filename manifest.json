@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 82,
-    "agent": 82,
-    "client": 82
+    "updater": 83,
+    "agent": 83,
+    "client": 83
   },
   "releases": [
+    {
+      "versionCode": 83,
+      "versionName": "0.21.0",
+      "source": "f1cb651 (f1cb651)",
+      "commit": "f1cb6516173d78c27b81f291395cb26bef75cdaf",
+      "updaterSource": "f1cb651 (f1cb651)",
+      "updaterCommit": "f1cb6516173d78c27b81f291395cb26bef75cdaf",
+      "date": "2026-12-21T21:38:59Z",
+      "notes": "A20 hattı S25'in kendi telefon uygulamasında (deneysel). Gelişmiş > Telefon uygulamasında A20 hattı.",
+      "apps": {
+        "agent": {
+          "path": "apks/83/a20remote-agent-0.21.0.apk",
+          "sha256": "428ff20c85169900ecb2fe6e058ba66f5915b24ef6047138dd3359b7f2d044c9",
+          "size": 2777790,
+          "versionName": "0.21.0"
+        },
+        "client": {
+          "path": "apks/83/a20remote-client-0.21.0.apk",
+          "sha256": "270e75dfff3166b010fc7e8a2403f4ccde6d8d59943da792e2ed22412f29e822",
+          "size": 233217,
+          "versionName": "0.21.0"
+        },
+        "updater": {
+          "path": "apks/83/a20remote-updater-0.21.0.apk",
+          "sha256": "8b68c782e8286cc6139a48dcf7c54a9ed0f776d48e49505d30dd10232f0cd1ef",
+          "size": 85668,
+          "versionName": "0.21.0"
+        }
+      }
+    },
     {
       "versionCode": 82,
       "versionName": "0.20.1",

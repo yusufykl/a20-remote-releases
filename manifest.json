@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 53,
-    "agent": 53,
-    "client": 53
+    "updater": 54,
+    "agent": 54,
+    "client": 54
   },
   "releases": [
+    {
+      "versionCode": 54,
+      "versionName": "0.16.4",
+      "source": "v0.14.3-30-g0b0cadf (0b0cadf)",
+      "commit": "0b0cadf1b8eff966e175b400c130b80a948eb961",
+      "updaterSource": "v0.14.3-30-g0b0cadf (0b0cadf)",
+      "updaterCommit": "0b0cadf1b8eff966e175b400c130b80a948eb961",
+      "date": "2026-12-21T12:32:33Z",
+      "notes": "Konuşma anahtarı servis + sürücü",
+      "apps": {
+        "agent": {
+          "path": "apks/54/a20remote-agent-0.16.4.apk",
+          "sha256": "66c69224433754dbf6f00379eeee58e2684cc4d60b437c963c3dd98622786967",
+          "size": 222778,
+          "versionName": "0.16.4"
+        },
+        "client": {
+          "path": "apks/54/a20remote-client-0.16.4.apk",
+          "sha256": "ec80b41c407ed6c963d3c99b3249c774ddddb54b0ba18316f7bef03b208a2653",
+          "size": 156257,
+          "versionName": "0.16.4"
+        },
+        "updater": {
+          "path": "apks/54/a20remote-updater-0.16.4.apk",
+          "sha256": "e0d0b715bac591d922f796999b7b09c60aad99a82373a36fce2bb821c5967457",
+          "size": 83884,
+          "versionName": "0.16.4"
+        }
+      }
+    },
     {
       "versionCode": 53,
       "versionName": "0.16.3",

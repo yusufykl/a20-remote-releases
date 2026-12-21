@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 44,
-    "agent": 44,
-    "client": 44
+    "updater": 45,
+    "agent": 45,
+    "client": 45
   },
   "releases": [
+    {
+      "versionCode": 45,
+      "versionName": "0.15.5",
+      "source": "v0.14.3-21-gae0c9a2 (ae0c9a2)",
+      "commit": "ae0c9a265de2d0dcc8152cc62a47b8252b5535b8",
+      "updaterSource": "v0.14.3-21-gae0c9a2 (ae0c9a2)",
+      "updaterCommit": "ae0c9a265de2d0dcc8152cc62a47b8252b5535b8",
+      "date": "2026-12-21T08:18:01Z",
+      "notes": "Cep kilidinde S25'ten dokunma Uyandır gerekmeden çalışır",
+      "apps": {
+        "agent": {
+          "path": "apks/45/a20remote-agent-0.15.5.apk",
+          "sha256": "26969a4047e1d20e6f9482181f70804bd4a225c493061f355f26e70a330b1ac9",
+          "size": 192854,
+          "versionName": "0.15.5"
+        },
+        "client": {
+          "path": "apks/45/a20remote-client-0.15.5.apk",
+          "sha256": "26f26d01f3f9717c5f71ba31208c6ff045153455f5e03f12dc1f2c7de90b197b",
+          "size": 143449,
+          "versionName": "0.15.5"
+        },
+        "updater": {
+          "path": "apks/45/a20remote-updater-0.15.5.apk",
+          "sha256": "3b17bda2253fee0fe9bfd78cdcc1c4adc55ab9de0bc7ee1974ded942fdd86bf2",
+          "size": 83884,
+          "versionName": "0.15.5"
+        }
+      }
+    },
     {
       "versionCode": 44,
       "versionName": "0.15.4",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 60,
-    "agent": 60,
-    "client": 60
+    "updater": 61,
+    "agent": 61,
+    "client": 61
   },
   "releases": [
+    {
+      "versionCode": 61,
+      "versionName": "0.16.11",
+      "source": "v0.14.3-37-g0f7b4d8 (0f7b4d8)",
+      "commit": "0f7b4d861900161ab2b12446720be641f880ebef",
+      "updaterSource": "v0.14.3-37-g0f7b4d8 (0f7b4d8)",
+      "updaterCommit": "0f7b4d861900161ab2b12446720be641f880ebef",
+      "date": "2026-12-21T13:16:34Z",
+      "notes": "Ekran yönü S25'i izler",
+      "apps": {
+        "agent": {
+          "path": "apks/61/a20remote-agent-0.16.11.apk",
+          "sha256": "82e6b5ec48ba55ac8b1dcc5816218753d6a33b916c4039c0535a8c5b8fb51ee7",
+          "size": 228750,
+          "versionName": "0.16.11"
+        },
+        "client": {
+          "path": "apks/61/a20remote-client-0.16.11.apk",
+          "sha256": "9b3bb1b403d7db5476b44f1a2ef050c234f957955f859bcdcd355d7c5d649a39",
+          "size": 161549,
+          "versionName": "0.16.11"
+        },
+        "updater": {
+          "path": "apks/61/a20remote-updater-0.16.11.apk",
+          "sha256": "2654e49aca19e03efa91946d29004436b962d036020ee4d422521f10999a17a3",
+          "size": 83980,
+          "versionName": "0.16.11"
+        }
+      }
+    },
     {
       "versionCode": 60,
       "versionName": "0.16.10",

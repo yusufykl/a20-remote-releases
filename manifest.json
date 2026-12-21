@@ -2,7 +2,9 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 40
+    "updater": 40,
+    "agent": 40,
+    "client": 40
   },
   "releases": [
     {

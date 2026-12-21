@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 71,
-    "agent": 71,
-    "client": 71
+    "updater": 72,
+    "agent": 72,
+    "client": 72
   },
   "releases": [
+    {
+      "versionCode": 72,
+      "versionName": "0.17.9",
+      "source": "v0.14.3-50-gd934418 (d934418)",
+      "commit": "d934418e9dde9f0dde5281e19a1cbc1e4d900596",
+      "updaterSource": "v0.14.3-50-gd934418 (d934418)",
+      "updaterCommit": "d934418e9dde9f0dde5281e19a1cbc1e4d900596",
+      "date": "2026-12-21T15:19:29Z",
+      "notes": "Başlatma raporu: yardımcı bağlanma/kopma",
+      "apps": {
+        "agent": {
+          "path": "apks/72/a20remote-agent-0.17.9.apk",
+          "sha256": "b405455ab60a9a3cdd5def3634533ddec0f4cb8a2fe2aa8f8d154b59131026e7",
+          "size": 2665738,
+          "versionName": "0.17.9"
+        },
+        "client": {
+          "path": "apks/72/a20remote-client-0.17.9.apk",
+          "sha256": "effaec471ba842cb1432602704d9c58f63b96a48afdd18148c8c8e75406247df",
+          "size": 165945,
+          "versionName": "0.17.9"
+        },
+        "updater": {
+          "path": "apks/72/a20remote-updater-0.17.9.apk",
+          "sha256": "82797c54e1cce6e8989197b52594a0f3cb432edfebf9a33a3c8d862e5b19baa0",
+          "size": 83976,
+          "versionName": "0.17.9"
+        }
+      }
+    },
     {
       "versionCode": 71,
       "versionName": "0.17.8",

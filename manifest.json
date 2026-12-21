@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 42,
-    "agent": 42,
-    "client": 42
+    "updater": 43,
+    "agent": 43,
+    "client": 43
   },
   "releases": [
+    {
+      "versionCode": 43,
+      "versionName": "0.15.3",
+      "source": "v0.14.3-17-gba2f6c0 (ba2f6c0)",
+      "commit": "ba2f6c0b6c6cf5dd0ba81adb8ee93c2d9a28edd2",
+      "updaterSource": "v0.14.3-17-gba2f6c0 (ba2f6c0)",
+      "updaterCommit": "ba2f6c0b6c6cf5dd0ba81adb8ee93c2d9a28edd2",
+      "date": "2026-12-21T07:30:44Z",
+      "notes": "S25 açılış çökmesi düzeltildi (açık tema, 0.14.0'dan beri)",
+      "apps": {
+        "agent": {
+          "path": "apks/43/a20remote-agent-0.15.3.apk",
+          "sha256": "93ffe4305bf6923d4bc6ea4c877f3b5b49b6d10e5ef081dfca9f274627ea40ea",
+          "size": 187426,
+          "versionName": "0.15.3"
+        },
+        "client": {
+          "path": "apks/43/a20remote-client-0.15.3.apk",
+          "sha256": "d5c991e93680cb93f357ddaf978051f338874bc10bfff67bffffa97ca3e759c0",
+          "size": 143181,
+          "versionName": "0.15.3"
+        },
+        "updater": {
+          "path": "apks/43/a20remote-updater-0.15.3.apk",
+          "sha256": "49f1237f385e4c1f79f290ed82b8e6348a58e1e3cded8a3502f3978a407c6b33",
+          "size": 83884,
+          "versionName": "0.15.3"
+        }
+      }
+    },
     {
       "versionCode": 42,
       "versionName": "0.15.2",

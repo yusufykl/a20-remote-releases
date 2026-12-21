@@ -4,6 +4,36 @@
   "target": {},
   "releases": [
     {
+      "versionCode": 39,
+      "versionName": "0.15.1",
+      "source": "v0.14.3-14-g12419a7 (12419a7)",
+      "commit": "12419a708055b4eacf2dc6fb50d35b95ded985c2",
+      "updaterSource": "v0.14.3-14-g12419a7 (12419a7)",
+      "updaterCommit": "12419a708055b4eacf2dc6fb50d35b95ded985c2",
+      "date": "2026-12-21T06:42:32Z",
+      "notes": "Ekranı uyandırma, onay/Play Protect tıklama, erişilebilirlik onarımı, 0.14.x düzeltmeleri",
+      "apps": {
+        "agent": {
+          "path": "apks/39/a20remote-agent-0.15.1.apk",
+          "sha256": "3dbc8bda3e5eba3dd875421cd249a01c6941166d452e7221898cb48d78d93dc8",
+          "size": 183954,
+          "versionName": "0.15.1"
+        },
+        "client": {
+          "path": "apks/39/a20remote-client-0.15.1.apk",
+          "sha256": "e1504c84bd62904fc8788cfbfa8423376697ff60d191f3aec3f000cf72fa492f",
+          "size": 136337,
+          "versionName": "0.15.1"
+        },
+        "updater": {
+          "path": "apks/39/a20remote-updater-0.15.1.apk",
+          "sha256": "9e2ffcb12258d59dff08c2851d98bb588a71906294cda1f0b378f24d22df7139",
+          "size": 80804,
+          "versionName": "0.15.1"
+        }
+      }
+    },
+    {
       "versionCode": 38,
       "versionName": "0.15.0",
       "source": "v0.14.3-9-gb20bec1 (b20bec1)",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 68,
-    "agent": 68,
-    "client": 68
+    "updater": 69,
+    "agent": 69,
+    "client": 69
   },
   "releases": [
+    {
+      "versionCode": 69,
+      "versionName": "0.17.6",
+      "source": "v0.14.3-47-ge97c1fb (e97c1fb)",
+      "commit": "e97c1fba6d5def64499670d1d87c42d5d34de08c",
+      "updaterSource": "v0.14.3-47-ge97c1fb (e97c1fb)",
+      "updaterCommit": "e97c1fba6d5def64499670d1d87c42d5d34de08c",
+      "date": "2026-12-21T14:56:53Z",
+      "notes": "Bilgisayarsız başlatma: Wi-Fi kapanır, hotspot geri gelir",
+      "apps": {
+        "agent": {
+          "path": "apks/69/a20remote-agent-0.17.6.apk",
+          "sha256": "ee6cf05927f7fb54db21a66af8b86fd5dc49b68d4d2e448cbc0e2e0094e627d7",
+          "size": 2656290,
+          "versionName": "0.17.6"
+        },
+        "client": {
+          "path": "apks/69/a20remote-client-0.17.6.apk",
+          "sha256": "4a2105ad1380f33fef7ae10c3157be9bf67900c741b34c51c9f2fa0b59ddbd76",
+          "size": 163693,
+          "versionName": "0.17.6"
+        },
+        "updater": {
+          "path": "apks/69/a20remote-updater-0.17.6.apk",
+          "sha256": "74306f766893c87ad1f81baf330c2adbbad8c72c97ec80e0babc3f6d05e1ee30",
+          "size": 83976,
+          "versionName": "0.17.6"
+        }
+      }
+    },
     {
       "versionCode": 68,
       "versionName": "0.17.5",

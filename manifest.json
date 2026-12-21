@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 45,
-    "agent": 45,
-    "client": 45
+    "updater": 46,
+    "agent": 46,
+    "client": 46
   },
   "releases": [
+    {
+      "versionCode": 46,
+      "versionName": "0.15.6",
+      "source": "v0.14.3-22-g3284308 (3284308)",
+      "commit": "328430865ce8a96622ec5093041a84249b27f13b",
+      "updaterSource": "v0.14.3-22-g3284308 (3284308)",
+      "updaterCommit": "328430865ce8a96622ec5093041a84249b27f13b",
+      "date": "2026-12-21T08:32:10Z",
+      "notes": "Cep kilidinde kullanım sırasında cepten sızma neredeyse yok",
+      "apps": {
+        "agent": {
+          "path": "apks/46/a20remote-agent-0.15.6.apk",
+          "sha256": "5dbe6fba0ed8139620b6b22e2fcdb1cb3ff55a63de9838e0c09d1dc33b54e466",
+          "size": 193654,
+          "versionName": "0.15.6"
+        },
+        "client": {
+          "path": "apks/46/a20remote-client-0.15.6.apk",
+          "sha256": "0baf16d3f6462793a78016fc71e50d12eeecbb8abf510e73e30ca188494a6364",
+          "size": 143601,
+          "versionName": "0.15.6"
+        },
+        "updater": {
+          "path": "apks/46/a20remote-updater-0.15.6.apk",
+          "sha256": "107af5630dde7d58c7a162a6f2d9cc5294eac6f9ef86f147d85592dc1b54679c",
+          "size": 83884,
+          "versionName": "0.15.6"
+        }
+      }
+    },
     {
       "versionCode": 45,
       "versionName": "0.15.5",

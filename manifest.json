@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 76,
-    "agent": 76,
-    "client": 76
+    "updater": 77,
+    "agent": 77,
+    "client": 77
   },
   "releases": [
+    {
+      "versionCode": 77,
+      "versionName": "0.18.1",
+      "source": "22544d1 (22544d1)",
+      "commit": "22544d1dbb1c3dc7d14d278fe5ab2da674e575d5",
+      "updaterSource": "22544d1 (22544d1)",
+      "updaterCommit": "22544d1dbb1c3dc7d14d278fe5ab2da674e575d5",
+      "date": "2026-12-21T20:24:04Z",
+      "notes": "Pil: arka planda kodlayıcı ve ekran kilidi bırakılıyor",
+      "apps": {
+        "agent": {
+          "path": "apks/77/a20remote-agent-0.18.1.apk",
+          "sha256": "89fc5338cf5529206094c90dacf4c9f3817c2f8039d8fbd7e96a5534c36802ab",
+          "size": 2685530,
+          "versionName": "0.18.1"
+        },
+        "client": {
+          "path": "apks/77/a20remote-client-0.18.1.apk",
+          "sha256": "1cb76a454aa86f500bd1ecfab2b1ae538e639aef019e0085a734263f765a744a",
+          "size": 168413,
+          "versionName": "0.18.1"
+        },
+        "updater": {
+          "path": "apks/77/a20remote-updater-0.18.1.apk",
+          "sha256": "53943008fdc17f9fec528c3f06ed3195b6f0ccebed5ab15991e6debbef64c620",
+          "size": 83976,
+          "versionName": "0.18.1"
+        }
+      }
+    },
     {
       "versionCode": 76,
       "versionName": "0.18.0",

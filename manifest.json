@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 48,
-    "agent": 48,
-    "client": 48
+    "updater": 49,
+    "agent": 49,
+    "client": 49
   },
   "releases": [
+    {
+      "versionCode": 49,
+      "versionName": "0.15.9",
+      "source": "v0.14.3-25-ge5c42fd (e5c42fd)",
+      "commit": "e5c42fd6b0af9ea70f8d2bd4f239f6e72e1476ac",
+      "updaterSource": "v0.14.3-25-ge5c42fd (e5c42fd)",
+      "updaterCommit": "e5c42fd6b0af9ea70f8d2bd4f239f6e72e1476ac",
+      "date": "2026-12-21T11:02:08Z",
+      "notes": "Görüşmede S25'ten konuşma (deneysel)",
+      "apps": {
+        "agent": {
+          "path": "apks/49/a20remote-agent-0.15.9.apk",
+          "sha256": "1a5d2e6dde1ed7c9bdba1db81373cdbf8c49d751f0c2b7136d1edc798276466b",
+          "size": 219426,
+          "versionName": "0.15.9"
+        },
+        "client": {
+          "path": "apks/49/a20remote-client-0.15.9.apk",
+          "sha256": "525a79f01348fc0cbcf61f2cc771decc07c48bf519af103588ec7ce181eae489",
+          "size": 155841,
+          "versionName": "0.15.9"
+        },
+        "updater": {
+          "path": "apks/49/a20remote-updater-0.15.9.apk",
+          "sha256": "16c8bdc817a0b97b9dc27d85778870b95f5725fad9d62bd3bf5d496cd24fa26e",
+          "size": 83884,
+          "versionName": "0.15.9"
+        }
+      }
+    },
     {
       "versionCode": 48,
       "versionName": "0.15.8",

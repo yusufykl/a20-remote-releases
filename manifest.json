@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 79,
-    "agent": 79,
-    "client": 79
+    "updater": 80,
+    "agent": 80,
+    "client": 80
   },
   "releases": [
+    {
+      "versionCode": 80,
+      "versionName": "0.19.0",
+      "source": "abd0442 (abd0442)",
+      "commit": "abd0442e60d1e06afac2959603569201cf87b7a3",
+      "updaterSource": "abd0442 (abd0442)",
+      "updaterCommit": "abd0442e60d1e06afac2959603569201cf87b7a3",
+      "date": "2026-12-21T21:01:18Z",
+      "notes": "Bildirim köprüsü: A20 bildirimleri ve aramaları, uygulama kapalıyken de S25'te. Eşleştirmeli ve şifreli.",
+      "apps": {
+        "agent": {
+          "path": "apks/80/a20remote-agent-0.19.0.apk",
+          "sha256": "136d319e05b5f16f0638c318dd5e2589d81d9eaee589d56380819eb48ce98c7a",
+          "size": 2740650,
+          "versionName": "0.19.0"
+        },
+        "client": {
+          "path": "apks/80/a20remote-client-0.19.0.apk",
+          "sha256": "940dc3b851c15b2151991f7d26ff16b5b56f177611d6473f4f500bee4c0abf52",
+          "size": 194129,
+          "versionName": "0.19.0"
+        },
+        "updater": {
+          "path": "apks/80/a20remote-updater-0.19.0.apk",
+          "sha256": "2f88c55f4191641e1cb23faf0e49824453f97466227ff9a14e459900a43bcec7",
+          "size": 85668,
+          "versionName": "0.19.0"
+        }
+      }
+    },
     {
       "versionCode": 79,
       "versionName": "0.18.3",

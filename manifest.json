@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 78,
-    "agent": 78,
-    "client": 78
+    "updater": 79,
+    "agent": 79,
+    "client": 79
   },
   "releases": [
+    {
+      "versionCode": 79,
+      "versionName": "0.18.3",
+      "source": "7dac069 (7dac069)",
+      "commit": "7dac069535c94f0c5f7098201964176702e4fd1e",
+      "updaterSource": "7dac069 (7dac069)",
+      "updaterCommit": "7dac069535c94f0c5f7098201964176702e4fd1e",
+      "date": "2026-12-21T20:36:30Z",
+      "notes": "Güncellemeler daha hızlı geliyor",
+      "apps": {
+        "agent": {
+          "path": "apks/79/a20remote-agent-0.18.3.apk",
+          "sha256": "510740a8799da78308c054efce3536b2c43e70af8e52a4b38346365088e81a28",
+          "size": 2688198,
+          "versionName": "0.18.3"
+        },
+        "client": {
+          "path": "apks/79/a20remote-client-0.18.3.apk",
+          "sha256": "bb3a66ba85c6be61a06919a9e3f67fdb8867a07f9f22042e621680d1d713ed4e",
+          "size": 168753,
+          "versionName": "0.18.3"
+        },
+        "updater": {
+          "path": "apks/79/a20remote-updater-0.18.3.apk",
+          "sha256": "930588ff576aec3f441524944549c4db44ed664b3cfe496add91774d6b2f8390",
+          "size": 85668,
+          "versionName": "0.18.3"
+        }
+      }
+    },
     {
       "versionCode": 78,
       "versionName": "0.18.2",

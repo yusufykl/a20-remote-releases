@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 84,
-    "agent": 84,
-    "client": 84
+    "updater": 85,
+    "agent": 85,
+    "client": 85
   },
   "releases": [
+    {
+      "versionCode": 85,
+      "versionName": "0.21.2",
+      "source": "9e663ec (9e663ec)",
+      "commit": "9e663ec62ee63c19dd2531ae93ec2d79c4e3d759",
+      "updaterSource": "9e663ec (9e663ec)",
+      "updaterCommit": "9e663ec62ee63c19dd2531ae93ec2d79c4e3d759",
+      "date": "2026-12-21T23:41:05Z",
+      "notes": "A20'ye gelen aramalar S25'in telefon uygulamasında çalar; mikrofon önceden hazırlanır.",
+      "apps": {
+        "agent": {
+          "path": "apks/85/a20remote-agent-0.21.2.apk",
+          "sha256": "97275ec1feabed523f006e18c2eae1c8c2cdb44d82dd08deb0c13d0ec2f2f5aa",
+          "size": 2778938,
+          "versionName": "0.21.2"
+        },
+        "client": {
+          "path": "apks/85/a20remote-client-0.21.2.apk",
+          "sha256": "a8beccbf4b088f564159480464c7926131d407adcb8c9462976c40222da9b06b",
+          "size": 235233,
+          "versionName": "0.21.2"
+        },
+        "updater": {
+          "path": "apks/85/a20remote-updater-0.21.2.apk",
+          "sha256": "7892488ba0d6ce3fe828724d43787328ce454780d9ed71022c0b9e130ef50038",
+          "size": 85660,
+          "versionName": "0.21.2"
+        }
+      }
+    },
     {
       "versionCode": 84,
       "versionName": "0.21.1",

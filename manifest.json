@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 102,
-    "agent": 102,
-    "client": 102
+    "updater": 103,
+    "agent": 103,
+    "client": 103
   },
   "releases": [
+    {
+      "versionCode": 103,
+      "versionName": "0.27.5",
+      "source": "v0.14.3-98-ge9ac901 (e9ac901)",
+      "commit": "e9ac9012158f51466eeef958a40d758b977a1002",
+      "updaterSource": "v0.14.3-98-ge9ac901 (e9ac901)",
+      "updaterCommit": "e9ac9012158f51466eeef958a40d758b977a1002",
+      "date": "2026-12-22T09:03:46Z",
+      "notes": "Çalma sesi sağlamlaştırıldı, VoLTE görüşmede ölçülüyor",
+      "apps": {
+        "agent": {
+          "path": "apks/103/a20remote-agent-0.27.5.apk",
+          "sha256": "56fafff41738a38ddbcd01f39209fb7bcaa1d6562ac1511c1e8136538a0fd434",
+          "size": 2883976,
+          "versionName": "0.27.5"
+        },
+        "client": {
+          "path": "apks/103/a20remote-client-0.27.5.apk",
+          "sha256": "fa7b4ba7e3b0b23003aeeb4c7dd6132f512e6036507d171a19095a790fcdaf38",
+          "size": 309049,
+          "versionName": "0.27.5"
+        },
+        "updater": {
+          "path": "apks/103/a20remote-updater-0.27.5.apk",
+          "sha256": "19fa0fb4212b3d4b0c88f052303ddd17caaf2bce1aab6df86086cebfd2f84973",
+          "size": 102584,
+          "versionName": "0.27.5"
+        }
+      }
+    },
     {
       "versionCode": 102,
       "versionName": "0.27.4",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 95,
-    "agent": 95,
-    "client": 95
+    "updater": 96,
+    "agent": 96,
+    "client": 96
   },
   "releases": [
+    {
+      "versionCode": 96,
+      "versionName": "0.26.0",
+      "source": "a18a400 (a18a400)",
+      "commit": "a18a4002cce9ff6b1eedae201eb8f4060681ef22",
+      "updaterSource": "a18a400 (a18a400)",
+      "updaterCommit": "a18a4002cce9ff6b1eedae201eb8f4060681ef22",
+      "date": "2026-12-22T07:26:32Z",
+      "notes": "Güvenlik: A20 artık yalnızca eşleşmiş S25'i kabul ediyor. Kurtarma: şarjı 1 dakikada 3 kez çıkarıp takmak.",
+      "apps": {
+        "agent": {
+          "path": "apks/96/a20remote-agent-0.26.0.apk",
+          "sha256": "9366bf2c6d01d9f932da03eae015f1b48e47927031241a1fa0c01a0bf32dfc81",
+          "size": 2853332,
+          "versionName": "0.26.0"
+        },
+        "client": {
+          "path": "apks/96/a20remote-client-0.26.0.apk",
+          "sha256": "547f65942fae3422df7adf8fcb57943b90994016b5c465bd3c5c92042a4911ea",
+          "size": 291129,
+          "versionName": "0.26.0"
+        },
+        "updater": {
+          "path": "apks/96/a20remote-updater-0.26.0.apk",
+          "sha256": "8957c8cc9f2d2f6d7693b9009145840b396db12e6d8b5be6fb990de01852957f",
+          "size": 85668,
+          "versionName": "0.26.0"
+        }
+      }
+    },
     {
       "versionCode": 95,
       "versionName": "0.25.0",

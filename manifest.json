@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 89,
-    "agent": 89,
-    "client": 89
+    "updater": 90,
+    "agent": 90,
+    "client": 90
   },
   "releases": [
+    {
+      "versionCode": 90,
+      "versionName": "0.22.2",
+      "source": "4ce0546 (4ce0546)",
+      "commit": "4ce0546880bc233e2b671cc652d45c3d694931ca",
+      "updaterSource": "4ce0546 (4ce0546)",
+      "updaterCommit": "4ce0546880bc233e2b671cc652d45c3d694931ca",
+      "date": "2026-12-22T00:09:19Z",
+      "notes": "Widget sadeleşti: Samsung'un pil widget'ıyla aynı görünüm, A20 ve S25 pili birlikte.",
+      "apps": {
+        "agent": {
+          "path": "apks/90/a20remote-agent-0.22.2.apk",
+          "sha256": "21862b4c352097f38de7cddb41304993ec0430ced1558397d3ecc3b5087e0d9b",
+          "size": 2803334,
+          "versionName": "0.22.2"
+        },
+        "client": {
+          "path": "apks/90/a20remote-client-0.22.2.apk",
+          "sha256": "dc235f088954556bbd66dbfccd73967c63f0336998db05b2f136028667b6664e",
+          "size": 260261,
+          "versionName": "0.22.2"
+        },
+        "updater": {
+          "path": "apks/90/a20remote-updater-0.22.2.apk",
+          "sha256": "3a4c0c7a28e1e7052d1dcd7a5548932fa3a88888ae4c5863126ab8e1855baa6f",
+          "size": 85668,
+          "versionName": "0.22.2"
+        }
+      }
+    },
     {
       "versionCode": 89,
       "versionName": "0.22.1",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 92,
-    "agent": 92,
-    "client": 92
+    "updater": 93,
+    "agent": 93,
+    "client": 93
   },
   "releases": [
+    {
+      "versionCode": 93,
+      "versionName": "0.23.0",
+      "source": "dfd40b3 (dfd40b3)",
+      "commit": "dfd40b3f7d3cc632c39032dc41c9281e0b2287d7",
+      "updaterSource": "dfd40b3 (dfd40b3)",
+      "updaterCommit": "dfd40b3f7d3cc632c39032dc41c9281e0b2287d7",
+      "date": "2026-12-22T07:02:56Z",
+      "notes": "Pano paylaşımı: S25'te kopyaladığınız yazı A20'ye, A20'de kopyaladığınız S25'e gelir.",
+      "apps": {
+        "agent": {
+          "path": "apks/93/a20remote-agent-0.23.0.apk",
+          "sha256": "ac47a3d89ad4f4279815e2d3f5d4bf321c744053a9d559de8ede1cdd575bec39",
+          "size": 2821060,
+          "versionName": "0.23.0"
+        },
+        "client": {
+          "path": "apks/93/a20remote-client-0.23.0.apk",
+          "sha256": "346a6e89e4c3586d0c7b45a8a3c081f40b17b6dfdc7eecc267672ad62f04a339",
+          "size": 268449,
+          "versionName": "0.23.0"
+        },
+        "updater": {
+          "path": "apks/93/a20remote-updater-0.23.0.apk",
+          "sha256": "0ce39374820ca415cc79c4dcc55a66405439e5767f4f052eaa942dd17f25d58f",
+          "size": 85668,
+          "versionName": "0.23.0"
+        }
+      }
+    },
     {
       "versionCode": 92,
       "versionName": "0.22.4",

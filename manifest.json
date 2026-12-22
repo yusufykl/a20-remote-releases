@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 87,
-    "agent": 87,
-    "client": 87
+    "updater": 88,
+    "agent": 88,
+    "client": 88
   },
   "releases": [
+    {
+      "versionCode": 88,
+      "versionName": "0.22.0",
+      "source": "9eafd1a (9eafd1a)",
+      "commit": "9eafd1a1ad562fa1203669a02dc8ed319335cfde",
+      "updaterSource": "9eafd1a (9eafd1a)",
+      "updaterCommit": "9eafd1a1ad562fa1203669a02dc8ed319335cfde",
+      "date": "2026-12-22T00:02:32Z",
+      "notes": "A20 sağlık uyarıları (pil, ısınma, şebeke) ve S25 ana ekran widget'ı.",
+      "apps": {
+        "agent": {
+          "path": "apks/88/a20remote-agent-0.22.0.apk",
+          "sha256": "b0e823887946460d294c92775696dc36d2c99870819b679641151374553da106",
+          "size": 2796330,
+          "versionName": "0.22.0"
+        },
+        "client": {
+          "path": "apks/88/a20remote-client-0.22.0.apk",
+          "sha256": "78005eaa1c99977578fd505d108b19fca0741943658dc6b863c7f68d9e4ef9d0",
+          "size": 249565,
+          "versionName": "0.22.0"
+        },
+        "updater": {
+          "path": "apks/88/a20remote-updater-0.22.0.apk",
+          "sha256": "3d045d7e316ac9fff6b8f933245aac2fb34883965102acfffb14d047c044a397",
+          "size": 85668,
+          "versionName": "0.22.0"
+        }
+      }
+    },
     {
       "versionCode": 87,
       "versionName": "0.21.4",

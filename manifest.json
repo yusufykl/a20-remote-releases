@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 114,
-    "agent": 114,
-    "client": 114
+    "updater": 115,
+    "agent": 115,
+    "client": 115
   },
   "releases": [
+    {
+      "versionCode": 115,
+      "versionName": "0.32.4",
+      "source": "v0.14.3-112-g4e1effd (4e1effd)",
+      "commit": "4e1effd3ba3609153226262b8c6ccab0e771a145",
+      "updaterSource": "v0.14.3-112-g4e1effd (4e1effd)",
+      "updaterCommit": "4e1effd3ba3609153226262b8c6ccab0e771a145",
+      "date": "2026-12-22T15:55:38Z",
+      "notes": "A20'den SMS gönderme denemesi, SMS merkezi doğru biçimde veriliyor",
+      "apps": {
+        "agent": {
+          "path": "apks/115/a20remote-agent-0.32.4.apk",
+          "sha256": "85b2361a225dffdb27d17300b9fda269424582b70c10a8bf73d9d423927293e0",
+          "size": 2936060,
+          "versionName": "0.32.4"
+        },
+        "client": {
+          "path": "apks/115/a20remote-client-0.32.4.apk",
+          "sha256": "f57d715bcb30bb134bb9eb2f1e48cccef5c3c6b53c672c8f6b370adcaf57e9f6",
+          "size": 391233,
+          "versionName": "0.32.4"
+        },
+        "updater": {
+          "path": "apks/115/a20remote-updater-0.32.4.apk",
+          "sha256": "d5f7c43c560ac7a78843e1683c89170bdf2dd92d60db14668925359453f5a032",
+          "size": 102608,
+          "versionName": "0.32.4"
+        }
+      }
+    },
     {
       "versionCode": 114,
       "versionName": "0.32.3",

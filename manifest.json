@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 90,
-    "agent": 90,
-    "client": 90
+    "updater": 91,
+    "agent": 91,
+    "client": 91
   },
   "releases": [
+    {
+      "versionCode": 91,
+      "versionName": "0.22.3",
+      "source": "3d10ed2 (3d10ed2)",
+      "commit": "3d10ed2805b5d8b32607c7fac9b51466d7aeb038",
+      "updaterSource": "3d10ed2 (3d10ed2)",
+      "updaterCommit": "3d10ed2805b5d8b32607c7fac9b51466d7aeb038",
+      "date": "2026-12-22T00:38:05Z",
+      "notes": "Widget'ın boyu, yazı tipi, simgeleri ve yeşili Samsung'un pil widget'ına eşitlendi.",
+      "apps": {
+        "agent": {
+          "path": "apks/91/a20remote-agent-0.22.3.apk",
+          "sha256": "f001782205a335ac646c1a5ecd0ed0d8ede945a429734b2e639f8bc7730b97d7",
+          "size": 2804130,
+          "versionName": "0.22.3"
+        },
+        "client": {
+          "path": "apks/91/a20remote-client-0.22.3.apk",
+          "sha256": "dbe0f5a345a99a648a8a7fa8862e0aa8a0e908bff215cdd427a315e534fb4cd1",
+          "size": 261189,
+          "versionName": "0.22.3"
+        },
+        "updater": {
+          "path": "apks/91/a20remote-updater-0.22.3.apk",
+          "sha256": "f067ab5a22cd85b8b25c7f058c0e7c0eabbbca19bd59b7f3edb5ee9821cb821f",
+          "size": 85668,
+          "versionName": "0.22.3"
+        }
+      }
+    },
     {
       "versionCode": 90,
       "versionName": "0.22.2",

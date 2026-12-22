@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 97,
-    "agent": 97,
-    "client": 97
+    "updater": 98,
+    "agent": 98,
+    "client": 98
   },
   "releases": [
+    {
+      "versionCode": 98,
+      "versionName": "0.27.0",
+      "source": "9cf0101 (9cf0101)",
+      "commit": "9cf0101d971802508fefb65eae38edbcdbe36397",
+      "updaterSource": "9cf0101 (9cf0101)",
+      "updaterCommit": "9cf0101d971802508fefb65eae38edbcdbe36397",
+      "date": "2026-12-22T07:48:38Z",
+      "notes": "Otomatik bekçi: A20 duran dokunma yardımcısını, kapanan erişilebilirliği ve donan görüntüyü kendisi düzeltir.",
+      "apps": {
+        "agent": {
+          "path": "apks/98/a20remote-agent-0.27.0.apk",
+          "sha256": "e65ee1b166780ec8c1e740b0fb50c270d6090386d44c72878844ab4b513dcf36",
+          "size": 2866304,
+          "versionName": "0.27.0"
+        },
+        "client": {
+          "path": "apks/98/a20remote-client-0.27.0.apk",
+          "sha256": "afff926da9022555a3b8253175bdd7373f3000035a5fe16311ede31eb4660aa0",
+          "size": 293961,
+          "versionName": "0.27.0"
+        },
+        "updater": {
+          "path": "apks/98/a20remote-updater-0.27.0.apk",
+          "sha256": "0e600433a8130e64ff322edf7754afee2b8cbe3184fe2b903da425226ed024ac",
+          "size": 85668,
+          "versionName": "0.27.0"
+        }
+      }
+    },
     {
       "versionCode": 97,
       "versionName": "0.26.1",

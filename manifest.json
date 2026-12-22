@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 112,
-    "agent": 112,
-    "client": 112
+    "updater": 113,
+    "agent": 113,
+    "client": 113
   },
   "releases": [
+    {
+      "versionCode": 113,
+      "versionName": "0.32.2",
+      "source": "v0.14.3-110-g280e7b0 (280e7b0)",
+      "commit": "280e7b0ae750f249c50c39919d590c3a0df6108e",
+      "updaterSource": "v0.14.3-110-g280e7b0 (280e7b0)",
+      "updaterCommit": "280e7b0ae750f249c50c39919d590c3a0df6108e",
+      "date": "2026-12-22T14:50:17Z",
+      "notes": "Bluetooth kulaklıkla aramada ses gitmemesi",
+      "apps": {
+        "agent": {
+          "path": "apks/113/a20remote-agent-0.32.2.apk",
+          "sha256": "f3e21d07d46f7af2b536bd8fe925b2b47d213d5a2b72834fa6ef26d067d41fbd",
+          "size": 2934092,
+          "versionName": "0.32.2"
+        },
+        "client": {
+          "path": "apks/113/a20remote-client-0.32.2.apk",
+          "sha256": "3b91ccbfd2c4a9aba13f27166d0d081ed2c9adb1fe8510125ea2ec9447ba3d71",
+          "size": 390705,
+          "versionName": "0.32.2"
+        },
+        "updater": {
+          "path": "apks/113/a20remote-updater-0.32.2.apk",
+          "sha256": "d34f76b74debaf2bd1fc509d0d6766b6345e46fee5b6e996857e0352d15fdb9a",
+          "size": 102608,
+          "versionName": "0.32.2"
+        }
+      }
+    },
     {
       "versionCode": 112,
       "versionName": "0.32.1",

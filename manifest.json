@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 111,
-    "agent": 111,
-    "client": 111
+    "updater": 112,
+    "agent": 112,
+    "client": 112
   },
   "releases": [
+    {
+      "versionCode": 112,
+      "versionName": "0.32.1",
+      "source": "v0.14.3-109-g7bd111b (7bd111b)",
+      "commit": "7bd111b5f46488a30d08d1d2c5986b158c5609d4",
+      "updaterSource": "v0.14.3-109-g7bd111b (7bd111b)",
+      "updaterCommit": "7bd111b5f46488a30d08d1d2c5986b158c5609d4",
+      "date": "2026-12-22T12:34:46Z",
+      "notes": "Temalar arasında hızlı geçiş düzeltildi",
+      "apps": {
+        "agent": {
+          "path": "apks/112/a20remote-agent-0.32.1.apk",
+          "sha256": "421a1ef43d5370dab822c3b6110fbd8c7bea3435c3bf85c7f53374bfc272982f",
+          "size": 2932284,
+          "versionName": "0.32.1"
+        },
+        "client": {
+          "path": "apks/112/a20remote-client-0.32.1.apk",
+          "sha256": "4ea2b3cae72ac43ce76d4922814184bd0ac7d6507d831fea84a621b5347c0448",
+          "size": 387525,
+          "versionName": "0.32.1"
+        },
+        "updater": {
+          "path": "apks/112/a20remote-updater-0.32.1.apk",
+          "sha256": "af5e93f10d918232f5f38549ba5d4968f85ee147c8316b189a06d0adffd2918f",
+          "size": 102608,
+          "versionName": "0.32.1"
+        }
+      }
+    },
     {
       "versionCode": 111,
       "versionName": "0.32.0",

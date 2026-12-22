@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 88,
-    "agent": 88,
-    "client": 88
+    "updater": 89,
+    "agent": 89,
+    "client": 89
   },
   "releases": [
+    {
+      "versionCode": 89,
+      "versionName": "0.22.1",
+      "source": "7f742b1 (7f742b1)",
+      "commit": "7f742b1599bacbbbe42ff7b2de1377c96c8b14d1",
+      "updaterSource": "7f742b1 (7f742b1)",
+      "updaterCommit": "7f742b1599bacbbbe42ff7b2de1377c96c8b14d1",
+      "date": "2026-12-22T00:06:00Z",
+      "notes": "Widget Samsung pil widget'ı görünümünde; arka planı ayarlardan kapatılabilir.",
+      "apps": {
+        "agent": {
+          "path": "apks/89/a20remote-agent-0.22.1.apk",
+          "sha256": "7257258d6ba829f74d4924af54a9561e6afc4b9730aecb2f607ad3a05cde7943",
+          "size": 2803730,
+          "versionName": "0.22.1"
+        },
+        "client": {
+          "path": "apks/89/a20remote-client-0.22.1.apk",
+          "sha256": "586b99f925be6c0a3ebe962269d949c55d31dbd565df06e91e1165641accda69",
+          "size": 260589,
+          "versionName": "0.22.1"
+        },
+        "updater": {
+          "path": "apks/89/a20remote-updater-0.22.1.apk",
+          "sha256": "573327e3d3b83078938d5050de2db46c17d8a5141cc822257689732b747bd56e",
+          "size": 85668,
+          "versionName": "0.22.1"
+        }
+      }
+    },
     {
       "versionCode": 88,
       "versionName": "0.22.0",

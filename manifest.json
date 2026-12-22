@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 109,
-    "agent": 109,
-    "client": 109
+    "updater": 110,
+    "agent": 110,
+    "client": 110
   },
   "releases": [
+    {
+      "versionCode": 110,
+      "versionName": "0.31.1",
+      "source": "v0.14.3-106-g729f001 (729f001)",
+      "commit": "729f0017c42e817287c0113aedb80f09bc57feca",
+      "updaterSource": "v0.14.3-106-g729f001 (729f001)",
+      "updaterCommit": "729f0017c42e817287c0113aedb80f09bc57feca",
+      "date": "2026-12-22T11:38:26Z",
+      "notes": "Kulaklıkla aramada mikrofonun sessiz kalması",
+      "apps": {
+        "agent": {
+          "path": "apks/110/a20remote-agent-0.31.1.apk",
+          "sha256": "96848c647f414a06bbb198e3539783be281515dcdc9b671accb810cbeaf7d151",
+          "size": 2918340,
+          "versionName": "0.31.1"
+        },
+        "client": {
+          "path": "apks/110/a20remote-client-0.31.1.apk",
+          "sha256": "bb1a40a4ad61bcc807c063b5603c74c1abf1972f6688566cb68a88e7ca0a8ac7",
+          "size": 358261,
+          "versionName": "0.31.1"
+        },
+        "updater": {
+          "path": "apks/110/a20remote-updater-0.31.1.apk",
+          "sha256": "76185583e43c3cc11124f935dc2934fead545eb2d3d33a6e21204dd39f759606",
+          "size": 102608,
+          "versionName": "0.31.1"
+        }
+      }
+    },
     {
       "versionCode": 109,
       "versionName": "0.31.0",

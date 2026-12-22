@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 106,
-    "agent": 106,
-    "client": 106
+    "updater": 107,
+    "agent": 107,
+    "client": 107
   },
   "releases": [
+    {
+      "versionCode": 107,
+      "versionName": "0.30.0",
+      "source": "v0.14.3-103-gdf28e6a (df28e6a)",
+      "commit": "df28e6a7f98dd8e6edac6cd7ed994a8944338ec1",
+      "updaterSource": "v0.14.3-103-gdf28e6a (df28e6a)",
+      "updaterCommit": "df28e6a7f98dd8e6edac6cd7ed994a8944338ec1",
+      "date": "2026-12-22T10:30:02Z",
+      "notes": "Hız testi, zayıf hatta takılma düzeltmesi, SMS teşhisi",
+      "apps": {
+        "agent": {
+          "path": "apks/107/a20remote-agent-0.30.0.apk",
+          "sha256": "55edc2233d08c3ed734de77fc3af6c0a992c862a62214b3a9c2d8e27876bbf56",
+          "size": 2903076,
+          "versionName": "0.30.0"
+        },
+        "client": {
+          "path": "apks/107/a20remote-client-0.30.0.apk",
+          "sha256": "05df4010657707a70bbe5b709bd18a9da5dc251711ebdcf075da64dd5ead2c16",
+          "size": 330233,
+          "versionName": "0.30.0"
+        },
+        "updater": {
+          "path": "apks/107/a20remote-updater-0.30.0.apk",
+          "sha256": "e16b247361bdb3086e788bc85b33ce45c79f432b68e2beb13fc5d23f0dd74af1",
+          "size": 102604,
+          "versionName": "0.30.0"
+        }
+      }
+    },
     {
       "versionCode": 106,
       "versionName": "0.29.0",

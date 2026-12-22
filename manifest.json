@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 110,
-    "agent": 110,
-    "client": 110
+    "updater": 111,
+    "agent": 111,
+    "client": 111
   },
   "releases": [
+    {
+      "versionCode": 111,
+      "versionName": "0.32.0",
+      "source": "v0.14.3-107-g050911a (050911a)",
+      "commit": "050911a76f514fa8bc813fde2ae06d585aaa6e27",
+      "updaterSource": "v0.14.3-107-g050911a (050911a)",
+      "updaterCommit": "050911a76f514fa8bc813fde2ae06d585aaa6e27",
+      "date": "2026-12-22T12:04:20Z",
+      "notes": "Temalar, karanlık mod, otomatik güncelleme ve sade Gelişmiş ayarlar",
+      "apps": {
+        "agent": {
+          "path": "apks/111/a20remote-agent-0.32.0.apk",
+          "sha256": "0ae00af6e3ba6f702fc1aebb4087f9de7024ba09bd389808bcb5baa54bd5b0cd",
+          "size": 2931756,
+          "versionName": "0.32.0"
+        },
+        "client": {
+          "path": "apks/111/a20remote-client-0.32.0.apk",
+          "sha256": "e507ce3de84be2bd69d8e053a544180cbfced488b14d7fcebd2962d75df3300c",
+          "size": 386373,
+          "versionName": "0.32.0"
+        },
+        "updater": {
+          "path": "apks/111/a20remote-updater-0.32.0.apk",
+          "sha256": "d6902de1a471a157df3a206e5fdea79205f793fe2bef17a15ebc581fcfd98cf3",
+          "size": 102608,
+          "versionName": "0.32.0"
+        }
+      }
+    },
     {
       "versionCode": 110,
       "versionName": "0.31.1",

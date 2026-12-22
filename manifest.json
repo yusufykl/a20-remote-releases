@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 103,
-    "agent": 103,
-    "client": 103
+    "updater": 104,
+    "agent": 104,
+    "client": 104
   },
   "releases": [
+    {
+      "versionCode": 104,
+      "versionName": "0.27.6",
+      "source": "v0.14.3-99-g141b233 (141b233)",
+      "commit": "141b233bd56dafe963253d9440b59d115d7e9b0a",
+      "updaterSource": "v0.14.3-99-g141b233 (141b233)",
+      "updaterCommit": "141b233bd56dafe963253d9440b59d115d7e9b0a",
+      "date": "2026-12-22T09:10:41Z",
+      "notes": "A20 hattında HD ses ölçülüp bildiriliyor",
+      "apps": {
+        "agent": {
+          "path": "apks/104/a20remote-agent-0.27.6.apk",
+          "sha256": "16173c78a39ee7cbdec8c6de13937fce7b42cf90b48cc630f041a36b8930e83d",
+          "size": 2885156,
+          "versionName": "0.27.6"
+        },
+        "client": {
+          "path": "apks/104/a20remote-client-0.27.6.apk",
+          "sha256": "4db10f13d1bc09ccca38028ed79e34f0dfa5c7aebe93b47710973eb97148fa34",
+          "size": 310885,
+          "versionName": "0.27.6"
+        },
+        "updater": {
+          "path": "apks/104/a20remote-updater-0.27.6.apk",
+          "sha256": "5ada5a42f806aa263ce6bbc27e223fff0a493d7973cd5166d2046b88b571050e",
+          "size": 102584,
+          "versionName": "0.27.6"
+        }
+      }
+    },
     {
       "versionCode": 103,
       "versionName": "0.27.5",

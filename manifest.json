@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 96,
-    "agent": 96,
-    "client": 96
+    "updater": 97,
+    "agent": 97,
+    "client": 97
   },
   "releases": [
+    {
+      "versionCode": 97,
+      "versionName": "0.26.1",
+      "source": "eec435d (eec435d)",
+      "commit": "eec435dcfe85c58d74272bd61a5ee120edbb462c",
+      "updaterSource": "eec435d (eec435d)",
+      "updaterCommit": "eec435dcfe85c58d74272bd61a5ee120edbb462c",
+      "date": "2026-12-22T07:33:42Z",
+      "notes": "Pil: uygulama arka plandayken ekran bağlantısı bırakılır, dönünce hemen kurulur.",
+      "apps": {
+        "agent": {
+          "path": "apks/97/a20remote-agent-0.26.1.apk",
+          "sha256": "360ae4e2ea9ecf634fb1891348bc5c9a0739bdc3a55880eabec0b8523c9c3015",
+          "size": 2853848,
+          "versionName": "0.26.1"
+        },
+        "client": {
+          "path": "apks/97/a20remote-client-0.26.1.apk",
+          "sha256": "90130126513f7d80b24450ffecf9064e987f5201893e8cb9c6b17cdf3bb7579b",
+          "size": 291909,
+          "versionName": "0.26.1"
+        },
+        "updater": {
+          "path": "apks/97/a20remote-updater-0.26.1.apk",
+          "sha256": "c6d49477040dbe4208e76e4ba4afeb5455d95dc0f344c0cd596a3f9450b812ab",
+          "size": 85668,
+          "versionName": "0.26.1"
+        }
+      }
+    },
     {
       "versionCode": 96,
       "versionName": "0.26.0",

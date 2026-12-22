@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 101,
-    "agent": 101,
-    "client": 101
+    "updater": 102,
+    "agent": 102,
+    "client": 102
   },
   "releases": [
+    {
+      "versionCode": 102,
+      "versionName": "0.27.4",
+      "source": "v0.14.3-97-gc53c272 (c53c272)",
+      "commit": "c53c2720b128c36e8196ac65ed3d910d280541c4",
+      "updaterSource": "v0.14.3-97-gc53c272 (c53c272)",
+      "updaterCommit": "c53c2720b128c36e8196ac65ed3d910d280541c4",
+      "date": "2026-12-22T08:52:43Z",
+      "notes": "Ararken çalma sesi, VoLTE teşhisi",
+      "apps": {
+        "agent": {
+          "path": "apks/102/a20remote-agent-0.27.4.apk",
+          "sha256": "f7ff2afbd09b46bac4a1696f796f229d50b3afa8282afeedb066fe385dfcdfa9",
+          "size": 2883556,
+          "versionName": "0.27.4"
+        },
+        "client": {
+          "path": "apks/102/a20remote-client-0.27.4.apk",
+          "sha256": "8291b59bdc62be908f4e596b701ef65c6ba5fdfe0bb4859d34dace9f3fc517a8",
+          "size": 308913,
+          "versionName": "0.27.4"
+        },
+        "updater": {
+          "path": "apks/102/a20remote-updater-0.27.4.apk",
+          "sha256": "40fa6ecbc3453d88368470517d84683b118781571d818caebd2485cf9295eb2d",
+          "size": 102584,
+          "versionName": "0.27.4"
+        }
+      }
+    },
     {
       "versionCode": 101,
       "versionName": "0.27.3",

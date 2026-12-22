@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 94,
-    "agent": 94,
-    "client": 94
+    "updater": 95,
+    "agent": 95,
+    "client": 95
   },
   "releases": [
+    {
+      "versionCode": 95,
+      "versionName": "0.25.0",
+      "source": "5be37c8 (5be37c8)",
+      "commit": "5be37c897fdeb30fa3dd03e7cfcdfb812ff143ad",
+      "updaterSource": "5be37c8 (5be37c8)",
+      "updaterCommit": "5be37c897fdeb30fa3dd03e7cfcdfb812ff143ad",
+      "date": "2026-12-22T07:18:24Z",
+      "notes": "Güvenlik: A20 ekran bağlantısı artık şifreli (eşleşmiş S25 ile).",
+      "apps": {
+        "agent": {
+          "path": "apks/95/a20remote-agent-0.25.0.apk",
+          "sha256": "ad72e3bf3ac5c93e32ca26ca0d186f79bed6dd6df60b03dd385033c25b8272fb",
+          "size": 2848516,
+          "versionName": "0.25.0"
+        },
+        "client": {
+          "path": "apks/95/a20remote-client-0.25.0.apk",
+          "sha256": "ab70a770abdd7b91f7661aff60bb10f18ec16eaf46273e2fa3f0677d85174107",
+          "size": 288769,
+          "versionName": "0.25.0"
+        },
+        "updater": {
+          "path": "apks/95/a20remote-updater-0.25.0.apk",
+          "sha256": "e949bf71023fa0858e0cdbe75ec08a7dab972133c6fffba8b607c198adae1702",
+          "size": 85668,
+          "versionName": "0.25.0"
+        }
+      }
+    },
     {
       "versionCode": 94,
       "versionName": "0.24.0",

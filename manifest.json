@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 105,
-    "agent": 105,
-    "client": 105
+    "updater": 106,
+    "agent": 106,
+    "client": 106
   },
   "releases": [
+    {
+      "versionCode": 106,
+      "versionName": "0.29.0",
+      "source": "v0.14.3-102-g66ea4a1 (66ea4a1)",
+      "commit": "66ea4a1d26ea557d0a17c4cc944d7564969a3910",
+      "updaterSource": "v0.14.3-102-g66ea4a1 (66ea4a1)",
+      "updaterCommit": "66ea4a1d26ea557d0a17c4cc944d7564969a3910",
+      "date": "2026-12-22T10:22:27Z",
+      "notes": "A20 aramaları S25'in Son aramalar listesinde",
+      "apps": {
+        "agent": {
+          "path": "apks/106/a20remote-agent-0.29.0.apk",
+          "sha256": "fd975467ff157f5bfd9b1146643106c018d1bffbf09640d151f10f40b968bc9e",
+          "size": 2894456,
+          "versionName": "0.29.0"
+        },
+        "client": {
+          "path": "apks/106/a20remote-client-0.29.0.apk",
+          "sha256": "992cb63b520412f11a08e06f3c1dde7c05cf3d1d2c05d2027d48e5ee5b9fd98a",
+          "size": 325525,
+          "versionName": "0.29.0"
+        },
+        "updater": {
+          "path": "apks/106/a20remote-updater-0.29.0.apk",
+          "sha256": "52fbdb56c070ca23a7bf48f64c04ad298c68900fb0a685c666940dbcda6e14df",
+          "size": 102584,
+          "versionName": "0.29.0"
+        }
+      }
+    },
     {
       "versionCode": 105,
       "versionName": "0.28.0",

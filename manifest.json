@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 108,
-    "agent": 108,
-    "client": 108
+    "updater": 109,
+    "agent": 109,
+    "client": 109
   },
   "releases": [
+    {
+      "versionCode": 109,
+      "versionName": "0.31.0",
+      "source": "v0.14.3-105-gbb817c3 (bb817c3)",
+      "commit": "bb817c3811cdf447bf5b13d035ae087993c00470",
+      "updaterSource": "v0.14.3-105-gbb817c3 (bb817c3)",
+      "updaterCommit": "bb817c3811cdf447bf5b13d035ae087993c00470",
+      "date": "2026-12-22T11:34:58Z",
+      "notes": "Yeni One UI arayüzü ve Gelişmiş ayarlar",
+      "apps": {
+        "agent": {
+          "path": "apks/109/a20remote-agent-0.31.0.apk",
+          "sha256": "1c4979bf4b74d1a1913a9fee716f3c437fadd2dac1f63715207e4a6359f0c402",
+          "size": 2916948,
+          "versionName": "0.31.0"
+        },
+        "client": {
+          "path": "apks/109/a20remote-client-0.31.0.apk",
+          "sha256": "45e910c9975574d8c588ac3c84f183e270d89027ded389c7be03627122635a28",
+          "size": 355873,
+          "versionName": "0.31.0"
+        },
+        "updater": {
+          "path": "apks/109/a20remote-updater-0.31.0.apk",
+          "sha256": "870e9bad51d41d22360db2e40f2fb9c96530bd2b496c109d9db06de1c0966868",
+          "size": 102608,
+          "versionName": "0.31.0"
+        }
+      }
+    },
     {
       "versionCode": 108,
       "versionName": "0.30.1",

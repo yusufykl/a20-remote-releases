@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 100,
-    "agent": 100,
-    "client": 100
+    "updater": 101,
+    "agent": 101,
+    "client": 101
   },
   "releases": [
+    {
+      "versionCode": 101,
+      "versionName": "0.27.3",
+      "source": "v0.14.3-96-ga4de6ca (a4de6ca)",
+      "commit": "a4de6ca05bc01a8f78c1669cfd79d935f67aea3a",
+      "updaterSource": "v0.14.3-96-ga4de6ca (a4de6ca)",
+      "updaterCommit": "a4de6ca05bc01a8f78c1669cfd79d935f67aea3a",
+      "date": "2026-12-22T08:28:50Z",
+      "notes": "Arama sesi ve mikrofon düzeltmeleri, Wi-Fi ölçümü",
+      "apps": {
+        "agent": {
+          "path": "apks/101/a20remote-agent-0.27.3.apk",
+          "sha256": "e67e4e7be4b509dbed92fa99b9bd74ab885d3e21e261df40eddc397563cc03ad",
+          "size": 2879532,
+          "versionName": "0.27.3"
+        },
+        "client": {
+          "path": "apks/101/a20remote-client-0.27.3.apk",
+          "sha256": "f71bda59befd7fa800dd41a053ec943fa462eee42c4dd782fa5342f8e2f727bc",
+          "size": 307877,
+          "versionName": "0.27.3"
+        },
+        "updater": {
+          "path": "apks/101/a20remote-updater-0.27.3.apk",
+          "sha256": "0c9393aff32dde733e381cbd51b170d715f8518caca68ac55f8f62e2ceb5dfe6",
+          "size": 102584,
+          "versionName": "0.27.3"
+        }
+      }
+    },
     {
       "versionCode": 100,
       "versionName": "0.27.2",

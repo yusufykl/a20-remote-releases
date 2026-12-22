@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 99,
-    "agent": 99,
-    "client": 99
+    "updater": 100,
+    "agent": 100,
+    "client": 100
   },
   "releases": [
+    {
+      "versionCode": 100,
+      "versionName": "0.27.2",
+      "source": "v0.14.3-94-g99a5fe1 (99a5fe1)",
+      "commit": "99a5fe1ac54fe390720bfa526d1b71307d26529f",
+      "updaterSource": "v0.14.3-94-g99a5fe1 (99a5fe1)",
+      "updaterCommit": "99a5fe1ac54fe390720bfa526d1b71307d26529f",
+      "date": "2026-12-22T08:22:36Z",
+      "notes": "GitHub'dan otomatik yayının ilk denemesi",
+      "apps": {
+        "agent": {
+          "path": "apks/100/a20remote-agent-0.27.2.apk",
+          "sha256": "250f7862830bf237ef53168cd1ba537685e6fec6b03cc38a38045880a323316c",
+          "size": 2877416,
+          "versionName": "0.27.2"
+        },
+        "client": {
+          "path": "apks/100/a20remote-client-0.27.2.apk",
+          "sha256": "48483ae8c0467e18971b61ca800b87bc4a0bfde330337e3fe9392e53c64d978c",
+          "size": 304025,
+          "versionName": "0.27.2"
+        },
+        "updater": {
+          "path": "apks/100/a20remote-updater-0.27.2.apk",
+          "sha256": "59b42789e4c050a827587071ab058f72ebb9f7bcad96cdc5dc8a4915afaa6d96",
+          "size": 102580,
+          "versionName": "0.27.2"
+        }
+      }
+    },
     {
       "versionCode": 99,
       "versionName": "0.27.1",

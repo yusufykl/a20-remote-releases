@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 113,
-    "agent": 113,
-    "client": 113
+    "updater": 114,
+    "agent": 114,
+    "client": 114
   },
   "releases": [
+    {
+      "versionCode": 114,
+      "versionName": "0.32.3",
+      "source": "v0.14.3-111-gf7f2e62 (f7f2e62)",
+      "commit": "f7f2e6280c84bcddb073f7d5c3f456f8da933d3f",
+      "updaterSource": "v0.14.3-111-gf7f2e62 (f7f2e62)",
+      "updaterCommit": "f7f2e6280c84bcddb073f7d5c3f456f8da933d3f",
+      "date": "2026-12-22T15:24:03Z",
+      "notes": "A20 pil uyarısı %50'de",
+      "apps": {
+        "agent": {
+          "path": "apks/114/a20remote-agent-0.32.3.apk",
+          "sha256": "95ffa6f1eb5827caaeb46b14a15d700cedf3ebc6408d4528fafbdad6fdeea948",
+          "size": 2934244,
+          "versionName": "0.32.3"
+        },
+        "client": {
+          "path": "apks/114/a20remote-client-0.32.3.apk",
+          "sha256": "2816ea6ea2bc73e770cdc02b2450f9c9742cecc12dd3959944e967ab3ed33fe0",
+          "size": 391145,
+          "versionName": "0.32.3"
+        },
+        "updater": {
+          "path": "apks/114/a20remote-updater-0.32.3.apk",
+          "sha256": "fe32510b83f00d71444580f7b704c14ae664abb8a7094d742ec59341f89183e6",
+          "size": 102608,
+          "versionName": "0.32.3"
+        }
+      }
+    },
     {
       "versionCode": 113,
       "versionName": "0.32.2",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 104,
-    "agent": 104,
-    "client": 104
+    "updater": 105,
+    "agent": 105,
+    "client": 105
   },
   "releases": [
+    {
+      "versionCode": 105,
+      "versionName": "0.28.0",
+      "source": "v0.14.3-101-gd6e51fd (d6e51fd)",
+      "commit": "d6e51fd5183fe50942184d0a48ab8ef09dbb6001",
+      "updaterSource": "v0.14.3-101-gd6e51fd (d6e51fd)",
+      "updaterCommit": "d6e51fd5183fe50942184d0a48ab8ef09dbb6001",
+      "date": "2026-12-22T10:10:53Z",
+      "notes": "\"A20'ye ulaşılamıyor\" uyarısı",
+      "apps": {
+        "agent": {
+          "path": "apks/105/a20remote-agent-0.28.0.apk",
+          "sha256": "ee3d93f6a21b9c295fa50212d6d20d96f2b65c1fae0eeab4c8004de2f238a411",
+          "size": 2888820,
+          "versionName": "0.28.0"
+        },
+        "client": {
+          "path": "apks/105/a20remote-client-0.28.0.apk",
+          "sha256": "fb12b8b5d7e0e1938e12f3ee3dffef4d38f55a46ce195bf73a871829fe2385b4",
+          "size": 317265,
+          "versionName": "0.28.0"
+        },
+        "updater": {
+          "path": "apks/105/a20remote-updater-0.28.0.apk",
+          "sha256": "0f07b5ed4bed036b3b978cd11c6679102e4604393d0039dd48a9026224d68fad",
+          "size": 102584,
+          "versionName": "0.28.0"
+        }
+      }
+    },
     {
       "versionCode": 104,
       "versionName": "0.27.6",

@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 91,
-    "agent": 91,
-    "client": 91
+    "updater": 92,
+    "agent": 92,
+    "client": 92
   },
   "releases": [
+    {
+      "versionCode": 92,
+      "versionName": "0.22.4",
+      "source": "71df2d2 (71df2d2)",
+      "commit": "71df2d2109f9330d600a951e92343776a39bce4b",
+      "updaterSource": "71df2d2 (71df2d2)",
+      "updaterCommit": "71df2d2109f9330d600a951e92343776a39bce4b",
+      "date": "2026-12-22T00:41:58Z",
+      "notes": "Widget'ta sinyal ve sıcaklık çubukları da renkli doluyor.",
+      "apps": {
+        "agent": {
+          "path": "apks/92/a20remote-agent-0.22.4.apk",
+          "sha256": "815b12f1f3a42608932e099ff2c51a7be618589126577ddddf772ba66ac7840e",
+          "size": 2805338,
+          "versionName": "0.22.4"
+        },
+        "client": {
+          "path": "apks/92/a20remote-client-0.22.4.apk",
+          "sha256": "fc465c88a88c2aa885326355a696f53f9a3f639a23452d1bd3f4dad131c32f05",
+          "size": 262921,
+          "versionName": "0.22.4"
+        },
+        "updater": {
+          "path": "apks/92/a20remote-updater-0.22.4.apk",
+          "sha256": "75107feb9112895c64bcb1fd824f240c56c74215ea4db161042df65c999f2782",
+          "size": 85668,
+          "versionName": "0.22.4"
+        }
+      }
+    },
     {
       "versionCode": 91,
       "versionName": "0.22.3",

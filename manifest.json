@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 116,
-    "agent": 116,
-    "client": 116
+    "updater": 117,
+    "agent": 117,
+    "client": 117
   },
   "releases": [
+    {
+      "versionCode": 117,
+      "versionName": "0.34.0",
+      "source": "v0.14.3-116-g28f180b (28f180b)",
+      "commit": "28f180b42e48ac2dd7f62b63c9041ae87b4f2fa4",
+      "updaterSource": "v0.14.3-116-g28f180b (28f180b)",
+      "updaterCommit": "28f180b42e48ac2dd7f62b63c9041ae87b4f2fa4",
+      "date": "2026-12-23T19:21:56Z",
+      "notes": "A20'nin ekranı internetten de açılır, düşük kalite",
+      "apps": {
+        "agent": {
+          "path": "apks/117/a20remote-agent-0.34.0.apk",
+          "sha256": "0932f708ef2110dd66dbe144025c1845b3920e619440bfa94509fcce9f95545b",
+          "size": 2968332,
+          "versionName": "0.34.0"
+        },
+        "client": {
+          "path": "apks/117/a20remote-client-0.34.0.apk",
+          "sha256": "1b8871e70bbd92d7c6f7f692a8f9f36b1175b405b735437d6c6232894c54da45",
+          "size": 412485,
+          "versionName": "0.34.0"
+        },
+        "updater": {
+          "path": "apks/117/a20remote-updater-0.34.0.apk",
+          "sha256": "2170860700a678aa0d145ba42e348edbc9fab5eb9a2b3edfb3de880f66867565",
+          "size": 114064,
+          "versionName": "0.34.0"
+        }
+      }
+    },
     {
       "versionCode": 116,
       "versionName": "0.33.0",

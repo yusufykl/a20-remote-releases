@@ -2,11 +2,41 @@
   "schema": 1,
   "pollSeconds": 120,
   "target": {
-    "updater": 115,
-    "agent": 115,
-    "client": 115
+    "updater": 116,
+    "agent": 116,
+    "client": 116
   },
   "releases": [
+    {
+      "versionCode": 116,
+      "versionName": "0.33.0",
+      "source": "v0.14.3-114-g38b6aaa (38b6aaa)",
+      "commit": "38b6aaa52c4f34211952c7e9bb4880028e6e2fe8",
+      "updaterSource": "v0.14.3-114-g38b6aaa (38b6aaa)",
+      "updaterCommit": "38b6aaa52c4f34211952c7e9bb4880028e6e2fe8",
+      "date": "2026-12-23T18:16:48Z",
+      "notes": "İnternetten bağlan, A20 yakında değilken köprü",
+      "apps": {
+        "agent": {
+          "path": "apks/116/a20remote-agent-0.33.0.apk",
+          "sha256": "1bc3fa95784f3d26680540b4a46be3557865231249e9b148fac5cec05ea96c90",
+          "size": 2963372,
+          "versionName": "0.33.0"
+        },
+        "client": {
+          "path": "apks/116/a20remote-client-0.33.0.apk",
+          "sha256": "41e0778aa5dd14d978b00c213b99920884a41a46b0df01f46568fdcd976f93fb",
+          "size": 409409,
+          "versionName": "0.33.0"
+        },
+        "updater": {
+          "path": "apks/116/a20remote-updater-0.33.0.apk",
+          "sha256": "61a61c373c042d75f067c54cb3578abaf9b410c75e41f7b739f37cbbddf08271",
+          "size": 113364,
+          "versionName": "0.33.0"
+        }
+      }
+    },
     {
       "versionCode": 115,
       "versionName": "0.32.4",
